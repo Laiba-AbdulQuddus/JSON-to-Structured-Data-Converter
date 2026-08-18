@@ -1,0 +1,1089 @@
+id,event_timestamp,category,status,region,metrics__value_a,metrics__value_b,tags,sub_category
+REC-00418,2026-01-11T17:46:00,Furniture,Cancelled,West,185.65,350.0,priority | return,B
+REC-00563,2026-01-15T11:11:00,Books,Pending,West,99.28,166.0,return | bulk | priority | new | retail | online,D
+REC-00286,2026-01-08T08:22:00,Clothing,Pending,East,102.41,185.0,new | online | priority,A
+REC-00856,2026-01-22T23:52:00,Furniture,Completed,East,19.79,184.0,discount,A
+REC-00871,2026-01-23T09:07:00,Clothing,Pending,North,127.4,185.0,discount,B
+REC-01040,2026-01-27T17:20:00,Furniture,Cancelled,West,787.5,174.0,online | discount | retail,A
+REC-00261,2026-01-07T16:57:00,Books,Pending,West,380.38,238.0,discount | return | bulk | priority | retail | new,
+REC-00102,2026-01-03T14:54:00,Electronics,Pending,South,861.54,371.0,retail | discount | online | new | priority | bulk,C
+REC-00654,2026-01-17T19:18:00,Books,Pending,South,95.61,439.0,retail | priority | discount | bulk | return,C
+REC-00998,2026-01-26T15:26:00,Furniture,Cancelled,South,296.76,490.0,new | return | priority | retail | discount,A
+REC-01036,2026-01-27T14:52:00,Clothing,Completed,East,18.39,183.0,retail | discount | priority,C
+REC-00197,2026-01-06T01:29:00,Furniture,Pending,East,998.14,245.0,retail | online | priority | bulk | return,C
+REC-00614,2026-01-16T18:38:00,Clothing,Cancelled,South,619.64,141.0,new | return | bulk,B
+REC-00131,2026-01-04T08:47:00,Grocery,Completed,West,921.95,442.0,discount | retail | bulk,D
+REC-01039,2026-01-27T16:43:00,Grocery,Completed,North,953.29,119.0,bulk | return,B
+REC-00429,2026-01-12T00:33:00,Electronics,Pending,East,562.5,295.0,online | retail,D
+REC-00696,2026-01-18T21:12:00,Clothing,Pending,South,138.92,41.0,return | new | bulk | discount,D
+REC-00390,2026-01-11T00:30:00,Clothing,Processing,East,168.77,281.0,priority | return | retail | online,B
+REC-00119,2026-01-04T01:23:00,Furniture,Processing,North,100.31,44.0,retail,A
+REC-00812,2026-01-21T20:44:00,Grocery,Completed,North,552.06,35.0,retail,D
+REC-00329,2026-01-09T10:53:00,Clothing,Completed,South,579.94,409.0,online | priority | return | discount,C
+REC-00086,2026-01-03T05:02:00,Clothing,Cancelled,West,460.79,165.0,return | priority,D
+REC-00573,2026-01-15T17:21:00,Books,Completed,North,575.65,323.0,new | retail | discount | online | priority,C
+REC-00655,2026-01-17T19:55:00,Electronics,Processing,South,255.35,223.0,priority | discount | bulk | new | return,A
+REC-00419,2026-01-11T18:23:00,Books,Completed,West,50.23,143.0,online | priority | return | bulk | new,C
+REC-00972,2026-01-25T23:24:00,Books,Processing,North,962.54,218.0,discount | return | priority | retail | bulk | new,
+REC-00776,2026-01-20T22:32:00,Books,Cancelled,East,967.05,447.0,priority | bulk,A
+REC-00895,2026-01-23T23:55:00,Clothing,Pending,West,364.51,111.0,new | return | discount | priority | retail | bulk,A
+REC-00568,2026-01-15T14:16:00,Books,Cancelled,South,58.43,76.0,return,C
+REC-00177,2026-01-05T13:09:00,Furniture,Processing,North,833.08,266.0,online | priority,B
+REC-00884,2026-01-23T17:08:00,Grocery,Processing,South,607.67,481.0,discount | priority | bulk,D
+REC-00977,2026-01-26T02:29:00,Furniture,Cancelled,North,936.06,457.0,bulk | retail | new | online | discount,D
+REC-00562,2026-01-15T10:34:00,Books,Pending,West,419.42,231.0,priority,D
+REC-01056,2026-01-28T03:12:00,Books,Pending,North,725.5,297.0,priority | online | return | new | retail,D
+REC-00694,2026-01-18T19:58:00,Electronics,Completed,South,924.18,246.0,online | return | bulk,B
+REC-00625,2026-01-17T01:25:00,Electronics,Processing,East,771.67,355.0,bulk | online | return | priority | new | retail,A
+REC-00132,2026-01-04T09:24:00,Grocery,Cancelled,North,410.98,495.0,priority | discount | retail,C
+REC-00608,2026-01-16T14:56:00,Grocery,Completed,West,848.34,122.0,discount | online | retail | return | new | bulk,D
+REC-00892,2026-01-23T22:04:00,Clothing,Completed,South,333.84,384.0,retail | bulk | new | discount,B
+REC-00081,2026-01-03T01:57:00,Furniture,Cancelled,South,928.4,225.0,retail | new | return | priority | online | discount,
+REC-00339,2026-01-09T17:03:00,Electronics,Cancelled,East,789.15,369.0,new,D
+REC-00701,2026-01-19T00:17:00,Furniture,Cancelled,South,902.64,276.0,return,A
+REC-01043,2026-01-27T19:11:00,Furniture,Cancelled,South,77.48,296.0,online | new | return,B
+REC-00357,2026-01-10T04:09:00,Clothing,Cancelled,West,271.5,336.0,discount | bulk | retail | new,B
+REC-00294,2026-01-08T13:18:00,Clothing,Completed,South,499.94,58.0,retail | return,A
+REC-00762,2026-01-20T13:54:00,Grocery,Completed,South,770.57,347.0,online,A
+REC-00186,2026-01-05T18:42:00,Grocery,Processing,South,222.99,181.0,new,C
+REC-00256,2026-01-07T13:52:00,Grocery,Pending,East,382.29,419.0,online | new | discount | priority,B
+REC-00040,2026-01-02T00:40:00,Books,Pending,East,436.98,,online | discount | bulk | new | return | priority,C
+,,,,,,,,
+REC-01025,2026-01-27T08:05:00,Books,Processing,South,218.63,115.0,return,B
+REC-00069,2026-01-02T18:33:00,Electronics,Processing,West,83.34,,new | priority | return | online | bulk | retail,A
+REC-00138,2026-01-04T13:06:00,Clothing,Completed,East,467.13,20.0,online,C
+REC-00529,2026-01-14T14:13:00,Books,Pending,East,16.5,114.0,bulk | online,A
+REC-00057,2026-01-02T11:09:00,Clothing,Completed,North,929.6,,retail | bulk | priority | new | online | return,A
+REC-00704,2026-01-19T02:08:00,Grocery,Cancelled,East,561.56,21.0,online,D
+REC-00589,2026-01-16T03:13:00,Clothing,Pending,East,578.34,88.0,online,C
+REC-00438,2026-01-12T06:06:00,Furniture,Cancelled,West,456.14,316.0,online | return | discount | priority | bulk | retail,C
+REC-00120,2026-01-04T02:00:00,Clothing,Pending,North,590.6,288.0,online | return | new | retail | priority,D
+REC-00276,2026-01-08T02:12:00,Grocery,Completed,South,304.73,17.0,online | bulk | new | retail,A
+REC-00854,2026-01-22T22:38:00,Books,Cancelled,West,335.33,54.0,bulk | new | retail | priority,A
+REC-00658,2026-01-17T21:46:00,Furniture,Completed,North,484.99,157.0,return | retail,A
+REC-00669,2026-01-18T04:33:00,Books,Cancelled,West,582.92,336.0,bulk | online | retail | discount | priority | return,B
+REC-00371,2026-01-10T12:47:00,Electronics,Processing,East,683.95,370.0,return,D
+REC-00870,2026-01-23T08:30:00,Furniture,Cancelled,North,365.5,43.0,bulk | discount | return,A
+REC-00417,2026-01-11T17:09:00,Books,Completed,North,746.23,104.0,bulk | retail | priority | online | return,B
+REC-00630,2026-01-17T04:30:00,Electronics,Processing,East,160.09,169.0,discount | new | bulk | retail,
+REC-00163,2026-01-05T04:31:00,Electronics,Cancelled,West,890.59,381.0,retail | online | priority | bulk,D
+REC-00650,2026-01-17T16:50:00,Clothing,Pending,North,244.75,212.0,retail | priority,A
+REC-00003,2026-01-01T01:51:00,Electronics,Pending,West,,80.0,bulk | online,A
+REC-00973,2026-01-26T00:01:00,Electronics,Pending,North,717.02,360.0,return | online | priority | new | bulk,D
+REC-00039,2026-01-02T00:03:00,Clothing,Processing,North,,296.0,online | new,D
+REC-00206,2026-01-06T07:02:00,Furniture,Cancelled,North,19.17,291.0,new | online | return | retail | discount,D
+REC-00056,2026-01-02T10:32:00,Furniture,Processing,North,,112.0,return | online | bulk | priority,A
+REC-00928,2026-01-24T20:16:00,Grocery,Processing,East,608.33,173.0,return | online | bulk,B
+REC-00345,2026-01-09T20:45:00,Clothing,Pending,North,59.14,293.0,bulk | retail | priority | new | discount,A
+REC-00168,2026-01-05T07:36:00,Furniture,Cancelled,East,389.03,291.0,discount,B
+,,,,,,,,
+REC-00960,2026-01-25T16:00:00,Books,Cancelled,East,137.21,319.0,new | discount | online | return,D
+REC-00993,2026-01-26T12:21:00,Books,Pending,East,366.96,415.0,return | discount | bulk,C
+,2026-01-01T00:00:00,Grocery,Pending,West,200.73,330.0,bulk | new | discount | retail,
+REC-01051,2026-01-28T00:07:00,Books,Processing,North,937.1,186.0,retail | priority | new | return,A
+REC-00910,2026-01-24T09:10:00,Books,Pending,South,512.35,219.0,retail | online | priority | discount | new | bulk,B
+REC-00183,2026-01-05T16:51:00,Clothing,Completed,East,249.32,63.0,retail | priority | return,A
+REC-00902,2026-01-24T04:14:00,Grocery,Cancelled,West,983.27,53.0,discount | bulk | priority | online | new | return,D
+REC-00851,2026-01-22T20:47:00,Clothing,Processing,East,318.08,454.0,bulk | priority | return | retail | discount,C
+REC-00382,2026-01-10T19:34:00,Furniture,Pending,East,318.97,53.0,discount | bulk | online | priority,A
+,,,,,,,,
+REC-00336,2026-01-09T15:12:00,Furniture,Pending,North,949.3,486.0,retail | discount | new | priority | online,C
+REC-00308,2026-01-08T21:56:00,Grocery,Cancelled,East,334.03,284.0,new | online | priority | return,C
+REC-00210,2026-01-06T09:30:00,Furniture,Processing,East,954.49,155.0,return | discount | new | online | retail,C
+REC-00430,2026-01-12T01:10:00,Grocery,Processing,West,323.24,200.0,new | discount | bulk | return | online | retail,A
+REC-00813,2026-01-21T21:21:00,Books,Cancelled,West,901.28,401.0,retail | return | discount | priority,B
+REC-01045,2026-01-27T20:25:00,Clothing,Cancelled,West,414.94,318.0,priority | retail | online | discount | bulk | new,D
+REC-00494,2026-01-13T16:38:00,Books,Completed,North,773.22,269.0,new,C
+,2026-01-01T00:00:00,Electronics,Pending,North,642.0,297.0,new,
+REC-00399,2026-01-11T06:03:00,Grocery,Pending,West,352.29,347.0,retail | priority | discount | new | bulk | online,D
+REC-00145,2026-01-04T17:25:00,Electronics,Cancelled,East,188.46,110.0,bulk | retail | priority,B
+REC-00107,2026-01-03T17:59:00,Books,Processing,East,42.39,190.0,retail | bulk,B
+REC-00173,2026-01-05T10:41:00,Clothing,Pending,South,795.76,261.0,new | priority,B
+REC-00462,2026-01-12T20:54:00,Grocery,Cancelled,East,856.43,217.0,online | discount | bulk | retail | new,D
+REC-00750,2026-01-20T06:30:00,Furniture,Processing,South,414.44,75.0,online,C
+REC-01022,2026-01-27T06:14:00,Books,Processing,South,390.78,298.0,retail | discount | return | priority | online | new,B
+REC-00450,2026-01-12T13:30:00,Clothing,Processing,West,888.3,4.0,priority | retail | bulk | discount | new,
+REC-00610,2026-01-16T16:10:00,Grocery,Completed,North,252.78,323.0,return | bulk | new | online | retail | discount,C
+REC-00148,2026-01-04T19:16:00,Furniture,Processing,East,754.87,402.0,priority | discount | bulk | online,D
+REC-00423,2026-01-11T20:51:00,Clothing,Cancelled,South,950.81,317.0,retail | discount | new | return | online,
+REC-00883,2026-01-23T16:31:00,Grocery,Completed,West,955.55,444.0,priority | bulk,C
+REC-00554,2026-01-15T05:38:00,Grocery,Processing,East,448.57,479.0,return | online | priority | discount | new | bulk,B
+REC-00779,2026-01-21T00:23:00,Clothing,Completed,South,143.76,98.0,bulk,A
+REC-00117,2026-01-04T00:09:00,Books,Processing,North,795.17,59.0,return | discount | priority | retail | bulk | new,
+REC-00736,2026-01-19T21:52:00,Grocery,Pending,South,115.75,110.0,retail | bulk | online,A
+REC-00679,2026-01-18T10:43:00,Clothing,Processing,South,718.8,219.0,retail | online | new,C
+REC-00509,2026-01-14T01:53:00,Furniture,Processing,West,254.69,18.0,retail | return,A
+REC-00578,2026-01-15T20:26:00,Furniture,Pending,East,835.49,473.0,retail | bulk | new | priority | return | discount,D
+REC-00084,2026-01-03T03:48:00,Books,Pending,West,198.7,307.0,return | priority | new | online | bulk,C
+REC-00034,2026-01-01T20:58:00,Electronics,Cancelled,West,974.1,,priority | bulk,B
+REC-00675,2026-01-18T08:15:00,Electronics,Cancelled,East,479.17,149.0,return | priority | discount | retail | bulk,
+REC-00778,2026-01-20T23:46:00,Electronics,Pending,West,465.56,208.0,return | discount | retail | online | bulk | priority,D
+REC-00137,2026-01-04T12:29:00,Furniture,Processing,North,474.23,324.0,bulk | online | discount,A
+REC-01035,2026-01-27T14:15:00,Furniture,Pending,North,247.93,44.0,discount | new | bulk | retail | return,
+REC-00747,2026-01-20T04:39:00,Furniture,Cancelled,South,59.29,317.0,discount | online | priority | new,
+REC-00585,2026-01-16T00:45:00,Furniture,Completed,West,393.71,443.0,new | bulk | online | return | discount,
+REC-00594,2026-01-16T06:18:00,Clothing,Processing,West,39.96,244.0,online,
+REC-00436,2026-01-12T04:52:00,Books,Completed,East,674.97,129.0,priority,D
+REC-00752,2026-01-20T07:44:00,Furniture,Processing,West,738.74,132.0,new,A
+REC-00307,2026-01-08T21:19:00,Electronics,Completed,South,230.95,265.0,retail,A
+,,,,,,,,
+REC-00334,2026-01-09T13:58:00,Books,Completed,East,308.75,70.0,return | retail,D
+REC-00020,2026-01-01T12:20:00,Grocery,Cancelled,North,,98.0,retail | priority | bulk | return | discount,D
+REC-00448,2026-01-12T12:16:00,Electronics,Cancelled,East,582.85,292.0,retail | return,D
+REC-00975,2026-01-26T01:15:00,Grocery,Processing,West,178.78,497.0,online,B
+REC-00213,2026-01-06T11:21:00,Grocery,Processing,South,764.24,349.0,bulk | new | discount | retail | online,C
+REC-00976,2026-01-26T01:52:00,Books,Completed,East,306.19,151.0,priority | new | discount,D
+REC-00100,2026-01-03T13:40:00,Books,Cancelled,South,99.23,152.0,return | retail | priority,B
+REC-00364,2026-01-10T08:28:00,Books,Processing,North,684.36,124.0,retail | discount | bulk,B
+REC-00405,2026-01-11T09:45:00,Grocery,Cancelled,West,719.49,187.0,retail | new | return | priority | discount | bulk,
+REC-00299,2026-01-08T16:23:00,Grocery,Completed,East,701.69,374.0,new | priority,A
+REC-00784,2026-01-21T03:28:00,Grocery,Processing,South,717.15,271.0,retail,C
+REC-00400,2026-01-11T06:40:00,Grocery,Pending,North,753.92,165.0,online | bulk,A
+REC-00916,2026-01-24T12:52:00,Books,Completed,West,886.15,472.0,retail,B
+REC-00831,2026-01-22T08:27:00,Electronics,Completed,South,419.03,459.0,return | retail | bulk | new | online | discount,A
+REC-00984,2026-01-26T06:48:00,Electronics,Completed,North,134.86,177.0,new | return | priority | bulk | online,C
+REC-00026,2026-01-01T16:02:00,Books,Cancelled,East,212.22,,priority | online | retail,B
+REC-00774,2026-01-20T21:18:00,Books,Completed,North,743.11,237.0,bulk | priority,
+REC-00324,2026-01-09T07:48:00,Grocery,Pending,North,617.97,316.0,return | online,
+REC-00512,2026-01-14T03:44:00,Electronics,Pending,West,331.27,86.0,discount | new | retail,B
+REC-00838,2026-01-22T12:46:00,Books,Processing,North,938.51,329.0,return | new | online | retail | priority | discount,A
+REC-00293,2026-01-08T12:41:00,Clothing,Completed,South,557.86,308.0,discount | online | new | return | bulk | retail,D
+REC-00491,2026-01-13T14:47:00,Electronics,Pending,East,235.94,163.0,online | return | bulk | retail | priority | discount,C
+REC-00728,2026-01-19T16:56:00,Books,Processing,North,527.05,187.0,priority | bulk | return | online,D
+REC-00215,2026-01-06T12:35:00,Books,Processing,North,683.49,368.0,retail | new | discount | bulk | return,D
+REC-00802,2026-01-21T14:34:00,Furniture,Cancelled,South,101.89,283.0,discount | online | priority,A
+REC-00178,2026-01-05T13:46:00,Clothing,Pending,East,948.01,266.0,bulk | new | online,B
+REC-00144,2026-01-04T16:48:00,Books,Processing,East,815.05,344.0,bulk | return | discount | new | online | priority,
+REC-00514,2026-01-14T04:58:00,Grocery,Completed,East,931.54,389.0,new | bulk | online | priority | discount | return,B
+REC-00571,2026-01-15T16:07:00,Electronics,Cancelled,East,374.88,195.0,bulk,D
+REC-00842,2026-01-22T15:14:00,Electronics,Completed,North,485.17,414.0,discount,C
+REC-00593,2026-01-16T05:41:00,Furniture,Pending,South,862.49,316.0,online | retail | priority,C
+REC-00757,2026-01-20T10:49:00,Grocery,Pending,East,739.5,252.0,discount | return,D
+REC-00567,2026-01-15T13:39:00,Books,Completed,West,245.5,302.0,retail | bulk | return | discount | new | online,
+REC-00550,2026-01-15T03:10:00,Electronics,Cancelled,South,160.19,460.0,return | priority | new | retail,B
+REC-00853,2026-01-22T22:01:00,Furniture,Pending,North,348.14,342.0,return | bulk | retail | online,C
+REC-00695,2026-01-18T20:35:00,Grocery,Cancelled,South,712.8,15.0,bulk | new | priority | discount | online | return,B
+REC-00707,2026-01-19T03:59:00,Electronics,Processing,West,527.44,347.0,new,B
+REC-00165,2026-01-05T05:45:00,Electronics,Completed,East,664.31,157.0,discount | return | retail | priority,D
+REC-00918,2026-01-24T14:06:00,Grocery,Pending,South,482.95,472.0,return | bulk | new,
+REC-00876,2026-01-23T12:12:00,Furniture,Pending,East,943.92,5.0,bulk | return | online | discount,B
+REC-00375,2026-01-10T15:15:00,Clothing,Pending,East,426.27,455.0,online | bulk | discount,C
+REC-00140,2026-01-04T14:20:00,Electronics,Processing,North,812.86,429.0,return | new | discount,B
+REC-00786,2026-01-21T04:42:00,Grocery,Completed,South,295.13,99.0,online | retail | priority | discount,C
+REC-00552,2026-01-15T04:24:00,Books,Pending,South,315.91,362.0,priority | retail | bulk | discount | return,A
+REC-00597,2026-01-16T08:09:00,Grocery,Processing,North,347.31,417.0,discount | retail | return | online | bulk | new,B
+REC-00036,2026-01-01T22:12:00,Grocery,Pending,South,,236.0,online | priority | return,
+REC-00668,2026-01-18T03:56:00,Books,Pending,West,353.23,228.0,return | new | online | priority | bulk | discount,B
+REC-00053,2026-01-02T08:41:00,Grocery,Pending,North,267.55,,retail | online,C
+REC-01062,2026-01-28T06:54:00,Grocery,Cancelled,South,557.23,84.0,retail | bulk | online | return | discount,
+REC-00607,2026-01-16T14:19:00,Books,Processing,South,459.85,218.0,bulk | retail | return | online | new,B
+REC-00782,2026-01-21T02:14:00,Grocery,Processing,North,861.2,300.0,priority | online,D
+REC-00007,2026-01-01T04:19:00,Books,Pending,South,171.77,,return | bulk | discount,B
+REC-00150,2026-01-04T20:30:00,Books,Pending,East,61.66,247.0,discount | new | bulk,A
+REC-00023,2026-01-01T14:11:00,Grocery,Cancelled,West,,357.0,bulk | discount | retail | priority | new | return,B
+REC-01032,2026-01-27T12:24:00,Grocery,Cancelled,West,828.98,85.0,bulk,C
+REC-00136,2026-01-04T11:52:00,Electronics,Pending,West,469.31,289.0,retail | return | discount | online | bulk,C
+REC-00681,2026-01-18T11:57:00,Furniture,Processing,West,148.17,301.0,new | priority | return | online | discount,C
+REC-00504,2026-01-13T22:48:00,Books,Processing,East,703.47,252.0,online | new,
+REC-00647,2026-01-17T14:59:00,Electronics,Pending,West,502.54,82.0,new | bulk | online | discount | return | priority,C
+REC-00640,2026-01-17T10:40:00,Clothing,Completed,South,328.37,494.0,bulk | new,B
+REC-00058,2026-01-02T11:46:00,Books,Completed,North,,220.0,online | new | discount | bulk | return | priority,D
+REC-00377,2026-01-10T16:29:00,Grocery,Cancelled,West,63.52,438.0,priority | bulk,C
+REC-00642,2026-01-17T11:54:00,Furniture,Completed,South,108.97,434.0,discount | retail | priority | new | bulk | return,A
+REC-00796,2026-01-21T10:52:00,Clothing,Cancelled,West,367.04,341.0,priority | discount,D
+REC-00837,2026-01-22T12:09:00,Furniture,Cancelled,South,882.19,374.0,priority | return | new,
+REC-00332,2026-01-09T12:44:00,Electronics,Processing,North,338.42,315.0,bulk | priority,C
+REC-00644,2026-01-17T13:08:00,Furniture,Pending,East,527.86,211.0,priority | discount,A
+REC-00556,2026-01-15T06:52:00,Furniture,Processing,West,479.11,84.0,priority | new,D
+REC-00627,2026-01-17T02:39:00,Furniture,Processing,South,649.03,56.0,discount | retail,B
+REC-00147,2026-01-04T18:39:00,Clothing,Pending,West,162.71,93.0,bulk | discount | priority | retail | new | return,C
+REC-00164,2026-01-05T05:08:00,Clothing,Cancelled,North,729.81,41.0,discount | priority | bulk | online,C
+REC-00738,2026-01-19T23:06:00,Grocery,Cancelled,East,30.86,496.0,new | return | bulk | priority | retail,
+REC-00760,2026-01-20T12:40:00,Grocery,Completed,South,132.42,48.0,bulk | online,B
+REC-00586,2026-01-16T01:22:00,Clothing,Processing,North,112.07,393.0,return | online | new | bulk | retail | discount,C
+REC-00479,2026-01-13T07:23:00,Furniture,Completed,North,920.99,347.0,retail | discount | new | return | priority | online,C
+REC-00874,2026-01-23T10:58:00,Grocery,Pending,South,726.1,108.0,priority | discount | return | retail,D
+REC-00787,2026-01-21T05:19:00,Books,Processing,South,884.34,371.0,retail | bulk | online | return | new | discount,C
+REC-00233,2026-01-06T23:41:00,Furniture,Completed,East,557.78,300.0,return | retail | online | priority | new,C
+REC-00719,2026-01-19T11:23:00,Grocery,Completed,West,351.69,183.0,online | new | priority | discount,B
+REC-00162,2026-01-05T03:54:00,Books,Processing,West,260.78,386.0,priority | online | return | new | discount | bulk,
+REC-00454,2026-01-12T15:58:00,Clothing,Completed,South,454.71,242.0,priority | bulk | retail | return,B
+REC-00096,2026-01-03T11:12:00,Grocery,Cancelled,East,642.55,218.0,online | retail | bulk | priority | return | discount,A
+REC-00555,2026-01-15T06:15:00,Electronics,Cancelled,South,600.4,119.0,new | online | bulk | retail | discount | priority,C
+REC-00677,2026-01-18T09:29:00,Grocery,Cancelled,North,333.1,312.0,priority | discount | return | bulk | retail | new,A
+REC-00903,2026-01-24T04:51:00,Furniture,Cancelled,South,639.0,453.0,online | return | retail | new | priority | discount,D
+REC-00994,2026-01-26T12:58:00,Furniture,Cancelled,South,588.48,45.0,priority,A
+REC-00492,2026-01-13T15:24:00,Books,Processing,West,175.64,438.0,priority,B
+REC-00624,2026-01-17T00:48:00,Electronics,Completed,South,382.2,392.0,discount | priority | new | return | retail | online,D
+REC-00721,2026-01-19T12:37:00,Electronics,Processing,West,572.37,462.0,online | new | retail | return,C
+REC-00411,2026-01-11T13:27:00,Clothing,Cancelled,West,806.75,71.0,discount | return | bulk | online,C
+REC-00995,2026-01-26T13:35:00,Electronics,Pending,South,707.61,474.0,new,C
+REC-00584,2026-01-16T00:08:00,Grocery,Pending,South,346.71,248.0,bulk | discount | online | return | new | retail,B
+REC-00525,2026-01-14T11:45:00,Electronics,Pending,West,197.57,270.0,priority | discount | bulk | retail | online | new,C
+REC-00557,2026-01-15T07:29:00,Electronics,Cancelled,West,230.33,344.0,bulk | priority,A
+REC-00691,2026-01-18T18:07:00,Clothing,Completed,East,825.08,7.0,discount | online,C
+REC-00099,2026-01-03T13:03:00,Furniture,Pending,East,680.99,370.0,return | priority | new | discount | bulk | online,
+REC-00229,2026-01-06T21:13:00,Clothing,Processing,North,874.88,97.0,return | bulk | discount | priority | retail,B
+REC-00187,2026-01-05T19:19:00,Grocery,Processing,East,541.32,434.0,retail,B
+REC-00830,2026-01-22T07:50:00,Furniture,Cancelled,East,218.52,492.0,online | new | priority | return | bulk,D
+REC-00580,2026-01-15T21:40:00,Books,Cancelled,East,75.55,77.0,bulk | new | online,D
+REC-00231,2026-01-06T22:27:00,Furniture,Cancelled,East,386.86,274.0,online | bulk | return | discount | retail | priority,D
+REC-00027,2026-01-01T16:39:00,Grocery,Cancelled,North,,319.0,new | bulk | discount | priority | online,
+REC-01052,2026-01-28T00:44:00,Grocery,Cancelled,East,639.33,43.0,new | online,D
+REC-00204,2026-01-06T05:48:00,Grocery,Processing,West,654.03,388.0,online | bulk | new,A
+REC-00880,2026-01-23T14:40:00,Books,Pending,North,828.21,309.0,new | priority | return | bulk,D
+,2026-01-01T00:00:00,Furniture,Processing,South,409.09,163.0,retail | priority,
+REC-00635,2026-01-17T07:35:00,Electronics,Pending,West,394.88,406.0,return | online | retail | discount | new,A
+,2026-01-01T00:00:00,Clothing,Pending,South,729.05,414.0,bulk | online | new | return,
+REC-00943,2026-01-25T05:31:00,Electronics,Cancelled,South,829.61,108.0,bulk | priority | new | return | retail | online,C
+REC-00195,2026-01-06T00:15:00,Furniture,Processing,South,823.44,125.0,discount,A
+REC-00083,2026-01-03T03:11:00,Furniture,Processing,East,513.78,140.0,bulk | retail | return | priority,D
+REC-00863,2026-01-23T04:11:00,Books,Cancelled,South,334.4,28.0,bulk | online | priority | retail | new | return,D
+REC-00722,2026-01-19T13:14:00,Grocery,Processing,East,576.81,414.0,new | return | priority | online,D
+REC-00565,2026-01-15T12:25:00,Clothing,Pending,South,870.13,92.0,new | retail | online | discount | return | priority,C
+REC-00497,2026-01-13T18:29:00,Books,Cancelled,West,143.76,486.0,discount | priority | bulk | retail | online | return,C
+REC-00970,2026-01-25T22:10:00,Grocery,Pending,East,639.28,45.0,retail | online | new,A
+REC-00397,2026-01-11T04:49:00,Clothing,Completed,South,488.25,250.0,retail,D
+REC-00025,2026-01-01T15:25:00,Electronics,Completed,South,409.74,,priority | discount | return | new | online,A
+REC-00060,2026-01-02T13:00:00,Grocery,Processing,East,,126.0,online,D
+REC-00889,2026-01-23T20:13:00,Furniture,Cancelled,East,669.99,35.0,return | bulk | priority | retail | discount | new,C
+REC-00188,2026-01-05T19:56:00,Clothing,Cancelled,West,372.28,206.0,discount,B
+REC-00631,2026-01-17T05:07:00,Grocery,Processing,North,544.73,2.0,return | retail | new | online,C
+REC-00008,2026-01-01T04:56:00,Electronics,Pending,North,,206.0,new | priority | discount,C
+REC-00024,2026-01-01T14:48:00,Books,Completed,East,,300.0,discount | bulk | priority | new,A
+REC-00268,2026-01-07T21:16:00,Books,Completed,South,372.14,101.0,new | online | retail | return,D
+REC-00879,2026-01-23T14:03:00,Electronics,Processing,South,480.03,169.0,retail | return | online | new | bulk,A
+REC-00900,2026-01-24T03:00:00,Grocery,Completed,South,221.64,183.0,priority | new | retail,
+REC-00958,2026-01-25T14:46:00,Electronics,Cancelled,West,148.46,252.0,online | discount | bulk | priority | return | new,A
+REC-00534,2026-01-14T17:18:00,Furniture,Completed,West,63.59,269.0,online,B
+REC-00133,2026-01-04T10:01:00,Electronics,Processing,North,250.88,302.0,discount | new | retail | online,C
+REC-00595,2026-01-16T06:55:00,Grocery,Pending,East,770.26,310.0,priority | discount | new | retail | online,A
+REC-00093,2026-01-03T09:21:00,Electronics,Cancelled,East,381.09,75.0,discount | retail,B
+REC-00242,2026-01-07T05:14:00,Grocery,Cancelled,North,895.84,471.0,priority,B
+REC-00456,2026-01-12T17:12:00,Grocery,Pending,North,26.4,268.0,return | retail | priority | new | bulk,D
+REC-00732,2026-01-19T19:24:00,Electronics,Cancelled,East,662.08,91.0,bulk | new | retail | return | discount | online,C
+REC-00690,2026-01-18T17:30:00,Furniture,Completed,South,548.28,447.0,bulk | return | online,C
+REC-00476,2026-01-13T05:32:00,Clothing,Processing,East,521.34,5.0,bulk | online | priority | return | new | discount,C
+REC-00475,2026-01-13T04:55:00,Electronics,Cancelled,North,388.85,404.0,return | bulk,B
+REC-00882,2026-01-23T15:54:00,Clothing,Completed,South,333.5,466.0,retail | priority | new | return,
+REC-00896,2026-01-24T00:32:00,Grocery,Cancelled,West,61.89,3.0,bulk,D
+REC-00404,2026-01-11T09:08:00,Books,Pending,West,950.85,187.0,bulk,B
+REC-00174,2026-01-05T11:18:00,Furniture,Processing,North,367.29,294.0,retail | discount | priority,A
+REC-00689,2026-01-18T16:53:00,Clothing,Completed,East,298.75,328.0,discount,B
+REC-00078,2026-01-03T00:06:00,Electronics,Processing,East,414.26,165.0,new | priority | online | retail | discount | return,C
+REC-00090,2026-01-03T07:30:00,Clothing,Processing,North,853.25,437.0,bulk | discount | retail | online | return | priority,
+REC-00033,2026-01-01T20:21:00,Electronics,Cancelled,East,,408.0,online,B
+,,,,,,,,
+REC-00386,2026-01-10T22:02:00,Books,Completed,North,665.35,335.0,new,A
+REC-00269,2026-01-07T21:53:00,Books,Processing,North,354.45,433.0,discount | priority | online | new,B
+REC-00179,2026-01-05T14:23:00,Books,Cancelled,South,628.77,315.0,new | discount | priority | return | bulk,C
+REC-00763,2026-01-20T14:31:00,Clothing,Completed,West,379.82,476.0,bulk,C
+REC-01053,2026-01-28T01:21:00,Electronics,Cancelled,West,872.58,269.0,return | online,
+REC-00257,2026-01-07T14:29:00,Books,Completed,West,943.55,108.0,bulk | online | new | retail,D
+REC-00574,2026-01-15T17:58:00,Clothing,Cancelled,South,618.15,255.0,return | bulk | retail | discount | new,B
+REC-00872,2026-01-23T09:44:00,Clothing,Pending,East,257.52,382.0,bulk | online | priority | discount | return | retail,A
+REC-00898,2026-01-24T01:46:00,Electronics,Completed,East,822.32,349.0,new | priority | bulk | return | online | discount,A
+REC-00751,2026-01-20T07:07:00,Furniture,Processing,South,375.94,351.0,retail | new | return | bulk | discount | priority,D
+REC-00303,2026-01-08T18:51:00,Clothing,Completed,East,715.2,296.0,new | retail | return | online | bulk | priority,B
+REC-01063,2026-01-28T07:31:00,Books,Completed,North,807.88,54.0,return,A
+REC-00453,2026-01-12T15:21:00,Furniture,Completed,South,65.35,133.0,discount | retail,A
+REC-00979,2026-01-26T03:43:00,Furniture,Completed,South,416.61,468.0,new | priority | online | return,D
+REC-00583,2026-01-15T23:31:00,Electronics,Cancelled,North,780.01,468.0,retail,A
+REC-00347,2026-01-09T21:59:00,Clothing,Completed,West,845.33,158.0,retail | bulk | online | new,D
+REC-00613,2026-01-16T18:01:00,Books,Pending,North,659.76,150.0,discount | new | online | retail | return | bulk,A
+REC-00156,2026-01-05T00:12:00,Furniture,Processing,West,72.18,429.0,discount | bulk | new | priority,B
+REC-01026,2026-01-27T08:42:00,Electronics,Pending,West,735.75,357.0,online | new | return | discount,
+REC-00523,2026-01-14T10:31:00,Books,Completed,North,930.91,107.0,retail | new | bulk | return | priority | online,C
+REC-00200,2026-01-06T03:20:00,Electronics,Processing,West,820.19,489.0,online | new,C
+REC-00481,2026-01-13T08:37:00,Grocery,Completed,East,399.78,352.0,retail | new,D
+REC-00845,2026-01-22T17:05:00,Electronics,Processing,East,891.18,356.0,bulk,B
+REC-00235,2026-01-07T00:55:00,Furniture,Pending,West,192.21,456.0,return | new | discount | bulk | retail,A
+REC-00737,2026-01-19T22:29:00,Grocery,Cancelled,North,323.33,217.0,return | priority | online | bulk,C
+REC-00076,2026-01-02T22:52:00,Electronics,Completed,West,737.19,310.0,new | bulk | priority,A
+REC-00709,2026-01-19T05:13:00,Clothing,Pending,West,131.53,430.0,return | retail | online | discount,D
+REC-00468,2026-01-13T00:36:00,Grocery,Processing,North,209.69,337.0,online | priority | new | return | bulk,
+REC-00238,2026-01-07T02:46:00,Electronics,Completed,East,540.38,147.0,discount,D
+REC-00398,2026-01-11T05:26:00,Electronics,Completed,East,658.42,7.0,bulk | return | discount | priority | online | retail,A
+REC-00493,2026-01-13T16:01:00,Clothing,Completed,South,175.24,53.0,new,D
+REC-00372,2026-01-10T13:24:00,Clothing,Cancelled,West,410.55,378.0,discount,B
+REC-00141,2026-01-04T14:57:00,Electronics,Pending,West,991.08,269.0,discount | priority | online | bulk | return,D
+REC-01042,2026-01-27T18:34:00,Electronics,Completed,South,768.65,159.0,bulk | new | retail | return | priority,C
+REC-00253,2026-01-07T12:01:00,Grocery,Cancelled,West,784.84,185.0,priority | return | retail,B
+REC-00553,2026-01-15T05:01:00,Books,Completed,South,324.42,451.0,return | new,C
+REC-00519,2026-01-14T08:03:00,Furniture,Completed,East,778.26,123.0,return | new | discount,D
+REC-00319,2026-01-09T04:43:00,Clothing,Pending,North,952.58,438.0,discount | return | bulk | priority,A
+REC-00621,2026-01-16T22:57:00,Electronics,Cancelled,West,466.5,346.0,priority | return | discount | bulk | online | retail,
+REC-00246,2026-01-07T07:42:00,Furniture,Completed,East,609.12,315.0,retail | online | new | return | priority,D
+REC-00244,2026-01-07T06:28:00,Furniture,Pending,West,929.59,154.0,discount | priority,D
+REC-00906,2026-01-24T06:42:00,Electronics,Pending,West,741.86,169.0,online | bulk,A
+REC-00824,2026-01-22T04:08:00,Books,Processing,North,489.33,209.0,priority | new | online | return | retail | discount,C
+REC-00384,2026-01-10T20:48:00,Clothing,Pending,South,948.6,471.0,new | priority | return | discount,B
+REC-00088,2026-01-03T06:16:00,Books,Cancelled,North,875.45,226.0,discount,D
+REC-00124,2026-01-04T04:28:00,Furniture,Processing,North,150.46,325.0,new,B
+REC-00073,2026-01-02T21:01:00,Grocery,Completed,South,924.67,404.0,discount | return | priority | retail | new | online,B
+REC-00560,2026-01-15T09:20:00,Books,Processing,North,197.95,226.0,online | bulk | retail | priority,D
+REC-00962,2026-01-25T17:14:00,Clothing,Pending,West,823.35,162.0,retail | new | discount | priority,A
+REC-00927,2026-01-24T19:39:00,Clothing,Completed,North,105.87,268.0,retail,
+REC-00988,2026-01-26T09:16:00,Grocery,Completed,East,990.49,476.0,retail | new,B
+REC-00773,2026-01-20T20:41:00,Grocery,Completed,West,664.25,292.0,online | bulk | discount,A
+REC-00064,2026-01-02T15:28:00,Furniture,Cancelled,East,478.53,,retail | return | discount,C
+REC-00316,2026-01-09T02:52:00,Clothing,Processing,North,540.57,494.0,retail | online,D
+REC-00780,2026-01-21T01:00:00,Furniture,Completed,South,486.31,75.0,priority | retail | discount | bulk | new | return,D
+,,,,,,,,
+REC-00487,2026-01-13T12:19:00,Grocery,Completed,South,69.44,417.0,retail | return | new,D
+REC-00720,2026-01-19T12:00:00,Clothing,Completed,North,870.25,59.0,priority | new | discount,
+REC-00121,2026-01-04T02:37:00,Electronics,Cancelled,East,358.13,296.0,priority | bulk | retail | return | new,C
+REC-00789,2026-01-21T06:33:00,Furniture,Completed,North,365.2,134.0,return | priority | bulk,A
+REC-00248,2026-01-07T08:56:00,Electronics,Cancelled,South,386.2,402.0,priority | return | retail | online | bulk | new,A
+REC-01004,2026-01-26T19:08:00,Furniture,Cancelled,South,263.43,9.0,return | discount | new | retail | online,C
+REC-00759,2026-01-20T12:03:00,Furniture,Processing,West,124.86,459.0,new | retail | online | return,D
+REC-00388,2026-01-10T23:16:00,Grocery,Completed,East,626.57,359.0,retail | new,A
+REC-00455,2026-01-12T16:35:00,Books,Cancelled,South,726.94,176.0,discount | bulk | new | priority,D
+REC-00201,2026-01-06T03:57:00,Electronics,Cancelled,West,659.41,383.0,priority | bulk | discount | online,C
+REC-00228,2026-01-06T20:36:00,Furniture,Cancelled,South,336.96,41.0,bulk | online | new | priority,A
+REC-00259,2026-01-07T15:43:00,Books,Processing,North,792.81,185.0,bulk | discount | return | new | retail | online,C
+REC-00013,2026-01-01T08:01:00,Furniture,Cancelled,South,543.99,,new | discount | online | retail | bulk,A
+REC-00764,2026-01-20T15:08:00,Furniture,Completed,North,465.63,363.0,retail | bulk | online | new | priority | return,D
+REC-00926,2026-01-24T19:02:00,Grocery,Completed,East,73.62,16.0,priority | retail | return | new | discount,A
+REC-00858,2026-01-23T01:06:00,Clothing,Pending,South,886.53,369.0,online | discount,B
+REC-00758,2026-01-20T11:26:00,Electronics,Pending,South,64.02,94.0,retail,C
+REC-00746,2026-01-20T04:02:00,Grocery,Cancelled,South,399.56,194.0,priority | new | return | bulk | discount,D
+REC-00267,2026-01-07T20:39:00,Books,Processing,West,14.41,110.0,online | return,A
+REC-00809,2026-01-21T18:53:00,Furniture,Processing,West,42.28,81.0,online | new | discount | retail | return,A
+REC-00310,2026-01-08T23:10:00,Electronics,Processing,North,240.67,178.0,bulk | return | new | online | discount | priority,C
+REC-00626,2026-01-17T02:02:00,Grocery,Processing,East,996.0,133.0,priority | retail | new,D
+REC-00520,2026-01-14T08:40:00,Furniture,Processing,South,616.91,166.0,return | online | new | discount,A
+REC-00999,2026-01-26T16:03:00,Furniture,Processing,West,566.87,200.0,discount | online | priority | bulk,
+REC-00059,2026-01-02T12:23:00,Grocery,Cancelled,West,710.24,,return | discount,C
+REC-01046,2026-01-27T21:02:00,Books,Processing,East,878.63,350.0,discount,A
+REC-00353,2026-01-10T01:41:00,Electronics,Processing,North,988.4,223.0,bulk | return,B
+REC-00756,2026-01-20T10:12:00,Furniture,Processing,East,750.35,475.0,online | bulk | discount | return,
+REC-00781,2026-01-21T01:37:00,Furniture,Processing,West,31.6,86.0,return | bulk,D
+REC-00985,2026-01-26T07:25:00,Grocery,Completed,West,485.39,145.0,new | retail | priority | discount,B
+REC-00483,2026-01-13T09:51:00,Furniture,Cancelled,West,958.94,176.0,priority | retail | return,B
+REC-00460,2026-01-12T19:40:00,Clothing,Pending,North,712.06,405.0,discount,A
+REC-00425,2026-01-11T22:05:00,Books,Cancelled,North,912.22,421.0,discount | bulk | retail,D
+REC-00929,2026-01-24T20:53:00,Clothing,Processing,West,614.7,500.0,bulk | online | new,A
+REC-00925,2026-01-24T18:25:00,Grocery,Processing,North,869.68,86.0,online,A
+REC-00385,2026-01-10T21:25:00,Electronics,Pending,North,372.93,334.0,retail,C
+REC-00115,2026-01-03T22:55:00,Grocery,Completed,West,715.28,228.0,new,C
+REC-00469,2026-01-13T01:13:00,Electronics,Cancelled,South,658.47,500.0,new | online,D
+REC-00948,2026-01-25T08:36:00,Electronics,Completed,East,974.42,92.0,new,C
+REC-00795,2026-01-21T10:15:00,Grocery,Processing,North,252.86,415.0,online | bulk | discount | priority,A
+REC-00718,2026-01-19T10:46:00,Furniture,Cancelled,East,811.46,299.0,bulk,C
+REC-00265,2026-01-07T19:25:00,Electronics,Pending,South,520.83,283.0,online | discount,D
+REC-00731,2026-01-19T18:47:00,Grocery,Processing,West,650.45,19.0,priority | online,B
+REC-00808,2026-01-21T18:16:00,Furniture,Pending,South,489.92,235.0,return | discount,A
+REC-00807,2026-01-21T17:39:00,Clothing,Processing,West,873.29,300.0,return | retail | bulk | discount,D
+REC-00368,2026-01-10T10:56:00,Clothing,Cancelled,East,429.57,193.0,retail | online | priority,D
+REC-00930,2026-01-24T21:30:00,Grocery,Processing,South,35.42,63.0,online | return | priority | bulk | discount,D
+REC-00262,2026-01-07T17:34:00,Electronics,Cancelled,West,921.34,44.0,bulk,B
+REC-01024,2026-01-27T07:28:00,Electronics,Cancelled,East,850.26,444.0,online | retail,B
+REC-00684,2026-01-18T13:48:00,Books,Cancelled,West,563.69,238.0,new | bulk,
+REC-00380,2026-01-10T18:20:00,Electronics,Pending,West,637.15,207.0,retail | bulk | new | discount,B
+REC-00063,2026-01-02T14:51:00,Books,Pending,West,649.44,,bulk | new | return | online,
+REC-00952,2026-01-25T11:04:00,Electronics,Processing,South,32.8,294.0,retail | online | new | priority | bulk,D
+REC-00170,2026-01-05T08:50:00,Furniture,Completed,North,738.32,256.0,retail | discount | new | online | priority,D
+REC-00354,2026-01-10T02:18:00,Books,Cancelled,East,911.7,469.0,new,D
+REC-00755,2026-01-20T09:35:00,Clothing,Processing,South,98.75,364.0,retail | priority | online | new | return,A
+REC-00587,2026-01-16T01:59:00,Furniture,Pending,East,283.88,164.0,return | new | online | priority,B
+REC-00600,2026-01-16T10:00:00,Electronics,Pending,South,888.39,463.0,bulk | new | priority | discount | retail | online,D
+REC-01058,2026-01-28T04:26:00,Books,Completed,North,226.44,97.0,return | discount | priority | retail,B
+REC-00305,2026-01-08T20:05:00,Electronics,Completed,South,55.52,187.0,priority | bulk | new | retail,B
+REC-00645,2026-01-17T13:45:00,Books,Pending,West,615.93,46.0,bulk | online | return | retail | new | discount,B
+REC-00743,2026-01-20T02:11:00,Electronics,Completed,South,633.85,406.0,priority | new | retail | bulk | online | discount,C
+REC-00333,2026-01-09T13:21:00,Furniture,Cancelled,North,31.69,301.0,priority | new | discount | online | return | bulk,
+REC-00139,2026-01-04T13:43:00,Electronics,Completed,West,468.08,284.0,new | retail | discount | priority | return | online,B
+REC-00029,2026-01-01T17:53:00,Furniture,Cancelled,North,,381.0,priority | online | return | bulk | discount,C
+REC-00798,2026-01-21T12:06:00,Furniture,Completed,North,93.93,162.0,bulk | priority | retail | new,D
+REC-00414,2026-01-11T15:18:00,Electronics,Completed,North,387.06,28.0,new | priority | online | return | retail | discount,
+REC-01054,2026-01-28T01:58:00,Electronics,Completed,West,348.6,386.0,priority | bulk | online,D
+REC-00839,2026-01-22T13:23:00,Books,Processing,West,367.86,389.0,return,B
+REC-00391,2026-01-11T01:07:00,Electronics,Completed,North,907.81,428.0,return | retail | priority | new | online,A
+REC-00435,2026-01-12T04:15:00,Furniture,Completed,South,674.27,291.0,bulk,D
+REC-00649,2026-01-17T16:13:00,Electronics,Pending,West,596.78,167.0,priority | return | online | bulk,A
+REC-00602,2026-01-16T11:14:00,Clothing,Completed,North,615.38,262.0,bulk | priority | online | new,C
+,,,,,,,,
+REC-00923,2026-01-24T17:11:00,Clothing,Processing,South,184.64,96.0,priority | bulk | retail | return | online | new,D
+REC-00566,2026-01-15T13:02:00,Furniture,Completed,South,960.83,2.0,bulk | online | new | retail | priority,D
+REC-00028,2026-01-01T17:16:00,Clothing,Completed,South,,81.0,bulk | discount | online | new,C
+REC-00686,2026-01-18T15:02:00,Electronics,Completed,East,498.12,497.0,discount,C
+REC-00528,2026-01-14T13:36:00,Books,Cancelled,East,962.04,230.0,new | return | bulk | online,A
+REC-01018,2026-01-27T03:46:00,Books,Cancelled,East,876.65,139.0,return | online | bulk | new,A
+REC-00318,2026-01-09T04:06:00,Furniture,Cancelled,South,100.3,128.0,retail | discount | new,C
+REC-01003,2026-01-26T18:31:00,Books,Cancelled,South,414.26,314.0,online | new | return,C
+REC-00637,2026-01-17T08:49:00,Books,Pending,North,46.51,73.0,return | new | retail | bulk,B
+REC-00263,2026-01-07T18:11:00,Clothing,Cancelled,East,460.78,106.0,retail | online | bulk | new | priority,D
+REC-00651,2026-01-17T17:27:00,Grocery,Processing,North,891.58,75.0,discount | retail,B
+REC-00859,2026-01-23T01:43:00,Furniture,Pending,North,184.32,135.0,new,B
+REC-00887,2026-01-23T18:59:00,Clothing,Processing,East,703.31,365.0,retail | discount | priority,D
+REC-00934,2026-01-24T23:58:00,Electronics,Cancelled,West,176.37,229.0,retail,B
+,,,,,,,,
+REC-00474,2026-01-13T04:18:00,Grocery,Processing,South,759.9,493.0,return | retail | discount | new,D
+REC-00569,2026-01-15T14:53:00,Electronics,Pending,North,670.33,430.0,online | bulk | new | discount | retail,D
+REC-00046,2026-01-02T04:22:00,Electronics,Processing,South,803.4,,discount | bulk | online | retail | return,D
+REC-00437,2026-01-12T05:29:00,Clothing,Cancelled,South,674.58,121.0,online,A
+REC-00908,2026-01-24T07:56:00,Furniture,Processing,East,191.71,323.0,new,D
+REC-00733,2026-01-19T20:01:00,Books,Cancelled,North,901.57,209.0,return | bulk | new,D
+REC-00287,2026-01-08T08:59:00,Grocery,Cancelled,South,434.94,47.0,new | bulk | priority | retail | return | online,B
+REC-00015,2026-01-01T09:15:00,Books,Pending,South,663.15,,priority | online | discount | retail | new,B
+REC-00459,2026-01-12T19:03:00,Grocery,Pending,East,482.37,120.0,online,
+REC-00656,2026-01-17T20:32:00,Electronics,Processing,North,431.44,202.0,bulk | return | new | retail,D
+REC-00216,2026-01-06T13:12:00,Furniture,Processing,West,568.27,287.0,return | online | new | retail,
+REC-00953,2026-01-25T11:41:00,Grocery,Cancelled,South,108.45,33.0,bulk | discount | priority | retail | online | new,D
+REC-00959,2026-01-25T15:23:00,Furniture,Completed,South,150.25,439.0,priority | discount,B
+REC-00498,2026-01-13T19:06:00,Clothing,Processing,South,806.66,227.0,online | retail | bulk,B
+REC-00240,2026-01-07T04:00:00,Clothing,Cancelled,West,88.23,492.0,retail | discount | priority | return,C
+REC-00184,2026-01-05T17:28:00,Electronics,Cancelled,West,865.52,215.0,bulk | priority,C
+REC-00365,2026-01-10T09:05:00,Grocery,Cancelled,East,171.88,458.0,return | bulk | new,C
+REC-00351,2026-01-10T00:27:00,Books,Processing,West,576.99,121.0,online | new | retail | return,
+REC-00518,2026-01-14T07:26:00,Grocery,Cancelled,East,546.19,233.0,bulk,D
+REC-00161,2026-01-05T03:17:00,Electronics,Cancelled,South,53.37,103.0,online,C
+REC-00548,2026-01-15T01:56:00,Books,Cancelled,East,495.03,382.0,new | online,C
+REC-00227,2026-01-06T19:59:00,Clothing,Pending,West,915.59,288.0,retail | discount | return | priority,D
+REC-00270,2026-01-07T22:30:00,Clothing,Completed,South,312.33,94.0,return | priority | discount,
+REC-00739,2026-01-19T23:43:00,Clothing,Cancelled,North,539.56,122.0,retail | new | bulk | online,C
+REC-00828,2026-01-22T06:36:00,Clothing,Completed,West,701.45,426.0,return | discount,
+REC-00767,2026-01-20T16:59:00,Grocery,Cancelled,South,129.4,252.0,return | online | discount | priority,C
+REC-00427,2026-01-11T23:19:00,Electronics,Pending,South,866.3,218.0,priority,D
+REC-00713,2026-01-19T07:41:00,Electronics,Processing,West,209.91,339.0,retail | discount | online | return,A
+REC-00620,2026-01-16T22:20:00,Grocery,Cancelled,North,106.39,273.0,online | retail | discount | bulk | priority | return,C
+REC-00740,2026-01-20T00:20:00,Electronics,Pending,East,218.28,456.0,retail | return,C
+REC-00094,2026-01-03T09:58:00,Furniture,Pending,North,613.4,196.0,return | priority | retail | bulk | new,D
+REC-00700,2026-01-18T23:40:00,Books,Cancelled,East,168.95,257.0,discount | priority | bulk | new | retail | online,B
+REC-00237,2026-01-07T02:09:00,Electronics,Pending,West,379.47,317.0,return | discount | retail | bulk | new | online,D
+REC-00967,2026-01-25T20:19:00,Electronics,Pending,East,947.05,200.0,online | return,D
+REC-00706,2026-01-19T03:22:00,Clothing,Processing,South,858.21,459.0,return | online | priority | new,D
+REC-00153,2026-01-04T22:21:00,Furniture,Completed,East,931.52,430.0,return | online | priority | discount | new | retail,
+REC-00044,2026-01-02T03:08:00,Electronics,Completed,South,,313.0,retail,D
+REC-00485,2026-01-13T11:05:00,Clothing,Pending,West,857.75,101.0,bulk | return,B
+REC-00505,2026-01-13T23:25:00,Electronics,Completed,South,972.61,145.0,priority | return | retail,A
+REC-01050,2026-01-27T23:30:00,Electronics,Cancelled,West,47.9,80.0,priority | return | bulk | online,A
+REC-00761,2026-01-20T13:17:00,Furniture,Cancelled,South,587.71,498.0,discount,B
+REC-00070,2026-01-02T19:10:00,Books,Pending,West,,227.0,bulk | discount | retail,C
+REC-00129,2026-01-04T07:33:00,Clothing,Pending,South,766.52,149.0,new | bulk | retail,D
+REC-00604,2026-01-16T12:28:00,Grocery,Processing,East,714.66,208.0,retail | discount | priority | return,D
+REC-00394,2026-01-11T02:58:00,Furniture,Pending,East,363.95,225.0,online | return | new | bulk | priority,B
+REC-00350,2026-01-09T23:50:00,Electronics,Cancelled,West,971.0,302.0,discount | new,D
+REC-01028,2026-01-27T09:56:00,Electronics,Processing,South,767.76,241.0,priority | return | discount | online | bulk | retail,C
+REC-00539,2026-01-14T20:23:00,Furniture,Completed,East,779.0,166.0,discount | new | return | retail | priority | online,C
+REC-00412,2026-01-11T14:04:00,Books,Pending,South,217.62,366.0,return | online | priority,B
+REC-00166,2026-01-05T06:22:00,Clothing,Processing,North,729.55,467.0,discount | retail | online,A
+REC-00449,2026-01-12T12:53:00,Clothing,Completed,East,382.57,465.0,discount | retail,C
+REC-00791,2026-01-21T07:47:00,Grocery,Cancelled,East,787.04,394.0,bulk,C
+REC-00224,2026-01-06T18:08:00,Furniture,Cancelled,East,244.53,449.0,return | discount,B
+REC-00289,2026-01-08T10:13:00,Furniture,Processing,North,236.66,46.0,bulk | new | return | online | priority | retail,B
+REC-01034,2026-01-27T13:38:00,Clothing,Pending,North,74.67,306.0,bulk,C
+REC-00160,2026-01-05T02:40:00,Furniture,Processing,West,635.42,416.0,new | return,D
+REC-00864,2026-01-23T04:48:00,Books,Completed,South,513.53,385.0,bulk | discount | online | retail | return | priority,
+REC-00708,2026-01-19T04:36:00,Grocery,Processing,North,744.02,457.0,new | online,B
+REC-00724,2026-01-19T14:28:00,Clothing,Completed,East,996.27,206.0,discount | return,A
+REC-00793,2026-01-21T09:01:00,Books,Completed,South,633.63,446.0,online | priority,C
+REC-01030,2026-01-27T11:10:00,Grocery,Cancelled,East,712.26,217.0,online | new,D
+REC-00697,2026-01-18T21:49:00,Grocery,Completed,South,116.74,407.0,discount | bulk | new | retail | return | priority,A
+REC-00463,2026-01-12T21:31:00,Books,Processing,South,376.51,285.0,online | bulk | discount | return,D
+REC-01010,2026-01-26T22:50:00,Books,Completed,West,390.15,57.0,bulk,A
+REC-00217,2026-01-06T13:49:00,Electronics,Pending,North,54.84,177.0,new | discount | bulk | return | priority | retail,C
+REC-00198,2026-01-06T02:06:00,Books,Cancelled,East,613.98,99.0,online | discount,
+REC-00821,2026-01-22T02:17:00,Furniture,Cancelled,West,681.82,31.0,online | priority | new | discount | return,D
+REC-00348,2026-01-09T22:36:00,Furniture,Cancelled,West,375.71,229.0,online,D
+REC-00416,2026-01-11T16:32:00,Books,Processing,South,515.81,408.0,online | return | new | retail | priority | bulk,C
+REC-00914,2026-01-24T11:38:00,Electronics,Cancelled,South,717.71,101.0,priority | new,A
+REC-00937,2026-01-25T01:49:00,Books,Completed,East,383.24,368.0,return | bulk | retail | discount | new | online,C
+REC-00542,2026-01-14T22:14:00,Furniture,Completed,North,742.19,125.0,priority | online | new | return | retail,A
+REC-00907,2026-01-24T07:19:00,Books,Processing,East,753.05,118.0,online | bulk | priority | discount | return | new,B
+REC-00725,2026-01-19T15:05:00,Books,Completed,East,280.63,291.0,retail | bulk | priority | online | new,C
+REC-00546,2026-01-15T00:42:00,Electronics,Cancelled,West,238.86,195.0,return | new | online | retail | discount,A
+REC-00969,2026-01-25T21:33:00,Clothing,Pending,West,709.72,94.0,online | retail | discount | bulk,C
+REC-00530,2026-01-14T14:50:00,Clothing,Pending,North,47.36,183.0,priority | online,C
+REC-00471,2026-01-13T02:27:00,Electronics,Cancelled,East,354.0,418.0,priority | discount | bulk,D
+REC-00300,2026-01-08T17:00:00,Grocery,Completed,West,616.17,29.0,return | bulk | priority,A
+REC-00768,2026-01-20T17:36:00,Electronics,Cancelled,South,494.73,454.0,retail | online | discount | bulk,A
+REC-00698,2026-01-18T22:26:00,Electronics,Cancelled,North,757.0,401.0,discount,B
+REC-00376,2026-01-10T15:52:00,Grocery,Completed,West,63.14,325.0,discount | bulk | new | retail | return,A
+REC-00577,2026-01-15T19:49:00,Books,Cancelled,North,122.7,171.0,retail | return | discount,A
+REC-00074,2026-01-02T21:38:00,Clothing,Pending,North,69.04,406.0,discount | return | bulk,C
+REC-00278,2026-01-08T03:26:00,Books,Cancelled,East,600.89,87.0,return | online | bulk,C
+REC-00089,2026-01-03T06:53:00,Electronics,Pending,West,872.22,497.0,new | retail,C
+,2026-01-01T00:00:00,Grocery,Completed,South,983.58,325.0,priority | bulk | return,
+REC-00949,2026-01-25T09:13:00,Books,Processing,South,630.7,207.0,new | bulk,B
+REC-00359,2026-01-10T05:23:00,Grocery,Cancelled,East,30.03,419.0,online | bulk | retail,A
+REC-00816,2026-01-21T23:12:00,Electronics,Cancelled,North,647.48,44.0,discount | bulk,A
+REC-00258,2026-01-07T15:06:00,Furniture,Cancelled,South,260.15,79.0,retail | bulk | new | return | online | priority,D
+REC-00680,2026-01-18T11:20:00,Clothing,Cancelled,East,977.75,448.0,new | priority | retail | discount | return,C
+REC-00001,2026-01-01T00:37:00,Electronics,Completed,East,,72.0,new | return | discount | bulk | online | priority,A
+,,,,,,,,
+REC-00441,2026-01-12T07:57:00,Books,Completed,South,649.1,42.0,bulk | priority | discount,
+REC-00835,2026-01-22T10:55:00,Grocery,Cancelled,North,287.95,464.0,return | discount | priority | new | retail | bulk,A
+REC-00314,2026-01-09T01:38:00,Furniture,Cancelled,East,852.4,475.0,return | bulk | online | discount,D
+REC-00618,2026-01-16T21:06:00,Electronics,Pending,West,404.76,155.0,return | discount | priority | retail,D
+REC-00674,2026-01-18T07:38:00,Books,Cancelled,North,921.23,208.0,bulk | priority | retail | online,B
+REC-00127,2026-01-04T06:19:00,Clothing,Pending,North,351.72,57.0,return | bulk | discount,D
+REC-00290,2026-01-08T10:50:00,Grocery,Pending,South,77.73,289.0,discount,B
+REC-00945,2026-01-25T06:45:00,Clothing,Pending,West,106.35,166.0,bulk | new | online | retail | discount,
+REC-00042,2026-01-02T01:54:00,Clothing,Cancelled,South,435.59,,return | online | retail | discount | priority,B
+REC-00754,2026-01-20T08:58:00,Clothing,Processing,East,140.92,457.0,new | discount | priority | online | bulk,D
+REC-00016,2026-01-01T09:52:00,Grocery,Cancelled,West,,232.0,priority,B
+REC-00692,2026-01-18T18:44:00,Grocery,Processing,East,921.7,84.0,priority,B
+REC-00067,2026-01-02T17:19:00,Books,Pending,East,55.06,,online | return | priority | retail | new,A
+REC-00891,2026-01-23T21:27:00,Electronics,Completed,West,387.34,382.0,bulk | priority | retail | new,
+REC-00596,2026-01-16T07:32:00,Clothing,Completed,East,537.42,206.0,retail | priority | discount | return | online,B
+REC-00311,2026-01-08T23:47:00,Electronics,Pending,South,425.62,493.0,priority,C
+REC-00167,2026-01-05T06:59:00,Electronics,Processing,East,517.96,384.0,priority | new | bulk | retail | return | online,A
+REC-00297,2026-01-08T15:09:00,Books,Cancelled,West,429.34,206.0,return,
+REC-00536,2026-01-14T18:32:00,Grocery,Cancelled,West,156.53,173.0,retail,A
+REC-00154,2026-01-04T22:58:00,Furniture,Processing,West,619.19,464.0,new,C
+REC-00478,2026-01-13T06:46:00,Furniture,Pending,East,214.71,104.0,bulk | discount,C
+REC-00909,2026-01-24T08:33:00,Electronics,Pending,North,638.02,73.0,priority | new,
+REC-00919,2026-01-24T14:43:00,Clothing,Processing,South,261.75,309.0,return | priority | new | discount | retail,D
+REC-00009,2026-01-01T05:33:00,Grocery,Processing,West,151.44,,return | discount,
+REC-00615,2026-01-16T19:15:00,Books,Pending,West,376.07,90.0,bulk | return | priority,D
+REC-00296,2026-01-08T14:32:00,Grocery,Completed,North,591.49,8.0,priority | new | return,D
+REC-00806,2026-01-21T17:02:00,Furniture,Processing,West,91.13,32.0,priority | retail | bulk | return,A
+REC-01037,2026-01-27T15:29:00,Grocery,Cancelled,South,705.63,50.0,retail | return | discount,A
+REC-00682,2026-01-18T12:34:00,Electronics,Processing,North,16.55,328.0,retail | priority | discount,D
+REC-00901,2026-01-24T03:37:00,Electronics,Processing,South,464.19,34.0,bulk | online | discount | return | new | retail,B
+REC-00352,2026-01-10T01:04:00,Electronics,Processing,South,949.57,86.0,bulk | priority,B
+REC-00533,2026-01-14T16:41:00,Electronics,Processing,North,782.32,472.0,online | retail | return,A
+REC-00043,2026-01-02T02:31:00,Furniture,Completed,East,,325.0,online | new | priority | bulk | return,B
+REC-00841,2026-01-22T14:37:00,Clothing,Completed,North,990.36,116.0,retail | new | priority | discount | return | bulk,C
+REC-00317,2026-01-09T03:29:00,Clothing,Completed,North,166.04,352.0,bulk | return | discount,A
+REC-00666,2026-01-18T02:42:00,Furniture,Cancelled,North,118.27,142.0,return,
+REC-00428,2026-01-11T23:56:00,Electronics,Pending,North,464.63,170.0,new,A
+REC-00401,2026-01-11T07:17:00,Books,Pending,West,409.24,121.0,retail,D
+REC-01027,2026-01-27T09:19:00,Books,Pending,North,155.42,73.0,priority,A
+REC-00358,2026-01-10T04:46:00,Clothing,Processing,South,622.06,349.0,retail | new | bulk | online | discount | return,A
+REC-00715,2026-01-19T08:55:00,Books,Cancelled,South,496.56,69.0,return | retail | bulk,A
+REC-00180,2026-01-05T15:00:00,Books,Completed,North,90.41,486.0,bulk | discount | online | priority | return | retail,
+REC-00946,2026-01-25T07:22:00,Books,Pending,West,699.0,150.0,priority | bulk,B
+REC-01002,2026-01-26T17:54:00,Clothing,Completed,South,989.64,108.0,new | bulk | online | discount | priority,A
+REC-00558,2026-01-15T08:06:00,Furniture,Processing,West,690.98,444.0,priority | retail | return | new,
+REC-00281,2026-01-08T05:17:00,Grocery,Processing,North,637.29,451.0,retail,C
+REC-01014,2026-01-27T01:18:00,Books,Processing,South,11.2,115.0,priority,D
+REC-00387,2026-01-10T22:39:00,Grocery,Processing,West,132.36,130.0,return | priority | bulk | new,
+REC-00693,2026-01-18T19:21:00,Books,Pending,South,797.16,287.0,return | discount | bulk | new | priority,
+REC-00092,2026-01-03T08:44:00,Electronics,Completed,West,174.7,154.0,new,C
+REC-00212,2026-01-06T10:44:00,Clothing,Pending,South,957.79,245.0,retail | return,C
+,2026-01-01T00:00:00,Electronics,Completed,North,161.84,192.0,online | priority | discount,
+REC-00823,2026-01-22T03:31:00,Furniture,Pending,West,513.54,259.0,new | online | bulk | return,D
+REC-00251,2026-01-07T10:47:00,Books,Cancelled,West,22.22,212.0,bulk | new | discount | priority,B
+REC-00032,2026-01-01T19:44:00,Electronics,Completed,South,,428.0,discount | bulk | priority,D
+REC-00510,2026-01-14T02:30:00,Books,Pending,West,395.23,493.0,online | priority | new,A
+,2026-01-01T00:00:00,Clothing,Cancelled,East,840.1,408.0,return | priority | new | retail,
+REC-00634,2026-01-17T06:58:00,Electronics,Cancelled,West,94.01,324.0,return | priority | bulk | new,B
+REC-00659,2026-01-17T22:23:00,Grocery,Processing,South,875.46,208.0,bulk | online,D
+REC-00421,2026-01-11T19:37:00,Electronics,Cancelled,South,957.42,267.0,bulk,B
+REC-00978,2026-01-26T03:06:00,Clothing,Cancelled,East,116.09,180.0,priority | retail | online | new | return | bulk,D
+REC-00629,2026-01-17T03:53:00,Books,Cancelled,West,28.58,255.0,return | bulk,A
+REC-00683,2026-01-18T13:11:00,Books,Pending,South,194.15,196.0,discount | retail | new,C
+REC-00819,2026-01-22T01:03:00,Grocery,Completed,East,442.65,213.0,bulk,
+REC-00116,2026-01-03T23:32:00,Books,Pending,North,134.93,320.0,discount | bulk | online | retail | return | priority,D
+REC-00496,2026-01-13T17:52:00,Furniture,Pending,South,38.29,340.0,bulk | online | retail,D
+REC-00531,2026-01-14T15:27:00,Books,Pending,South,263.68,154.0,discount,
+REC-00961,2026-01-25T16:37:00,Furniture,Processing,West,92.42,131.0,retail | return | priority | discount | new | bulk,B
+REC-00878,2026-01-23T13:26:00,Furniture,Pending,East,572.51,410.0,discount | bulk | retail | return | new,D
+REC-00783,2026-01-21T02:51:00,Electronics,Cancelled,North,111.64,434.0,retail | bulk | return | online | new | priority,
+REC-00857,2026-01-23T00:29:00,Furniture,Cancelled,West,202.46,300.0,new | bulk | priority,B
+REC-00470,2026-01-13T01:50:00,Clothing,Processing,West,590.22,266.0,return,A
+REC-00374,2026-01-10T14:38:00,Clothing,Completed,West,136.66,133.0,bulk | discount | priority | online | retail | new,B
+REC-00996,2026-01-26T14:12:00,Clothing,Processing,South,538.22,79.0,priority,B
+REC-00499,2026-01-13T19:43:00,Clothing,Completed,North,528.08,389.0,online | bulk,D
+REC-00264,2026-01-07T18:48:00,Clothing,Completed,East,54.24,364.0,new,C
+REC-00559,2026-01-15T08:43:00,Clothing,Processing,North,525.44,232.0,bulk | new | priority | retail,A
+REC-00360,2026-01-10T06:00:00,Furniture,Pending,East,974.48,227.0,online | return | retail,
+REC-00503,2026-01-13T22:11:00,Grocery,Pending,North,190.58,149.0,return,D
+REC-00717,2026-01-19T10:09:00,Clothing,Processing,West,620.77,181.0,online | new | return,A
+REC-00344,2026-01-09T20:08:00,Electronics,Completed,East,213.49,98.0,return | discount | bulk | online,C
+REC-00938,2026-01-25T02:26:00,Electronics,Cancelled,North,120.27,175.0,discount | priority | new | online | bulk | return,D
+REC-00103,2026-01-03T15:31:00,Books,Completed,West,374.9,384.0,online | discount | retail | bulk | new | return,D
+REC-01005,2026-01-26T19:45:00,Books,Pending,West,228.43,138.0,discount | return,D
+REC-00730,2026-01-19T18:10:00,Grocery,Pending,North,158.46,15.0,bulk | online,D
+REC-01001,2026-01-26T17:17:00,Clothing,Cancelled,North,179.4,24.0,priority | online | new | bulk | retail,B
+REC-00646,2026-01-17T14:22:00,Electronics,Completed,East,864.1,277.0,priority | retail | bulk | online | new,B
+REC-00538,2026-01-14T19:46:00,Books,Pending,West,401.37,293.0,discount | bulk,B
+REC-00234,2026-01-07T00:18:00,Furniture,Processing,South,504.31,336.0,online | bulk | retail | discount | priority | new,
+REC-00298,2026-01-08T15:46:00,Clothing,Completed,East,88.23,472.0,bulk | priority,C
+REC-01009,2026-01-26T22:13:00,Electronics,Processing,South,460.47,331.0,new | return | discount | priority,A
+REC-00018,2026-01-01T11:06:00,Electronics,Completed,East,80.15,,return | retail | priority,
+REC-00047,2026-01-02T04:59:00,Furniture,Processing,West,266.6,,online | discount | retail | priority | return | bulk,A
+REC-00727,2026-01-19T16:19:00,Books,Processing,South,882.09,322.0,discount | priority | bulk | retail | new | return,C
+REC-00484,2026-01-13T10:28:00,Grocery,Cancelled,East,855.78,144.0,priority | discount | bulk | return,A
+REC-00254,2026-01-07T12:38:00,Grocery,Completed,South,311.61,486.0,online | discount | retail | bulk,D
+REC-00501,2026-01-13T20:57:00,Electronics,Cancelled,South,417.62,288.0,retail | priority | return | bulk,D
+REC-00002,2026-01-01T01:14:00,Electronics,Pending,South,510.3,,priority | return | discount | retail | new,D
+REC-00956,2026-01-25T13:32:00,Furniture,Completed,East,852.94,18.0,new,C
+REC-00632,2026-01-17T05:44:00,Clothing,Processing,North,635.95,491.0,new | online | discount | return | bulk | priority,C
+REC-00818,2026-01-22T00:26:00,Electronics,Cancelled,South,252.83,362.0,retail | new | discount | online | priority,A
+REC-00936,2026-01-25T01:12:00,Clothing,Pending,East,669.27,488.0,new | return | priority | retail | bulk | discount,
+REC-00965,2026-01-25T19:05:00,Grocery,Pending,West,952.27,401.0,priority,C
+REC-00641,2026-01-17T11:17:00,Clothing,Completed,North,281.15,388.0,priority | return | online | bulk,D
+REC-00079,2026-01-03T00:43:00,Grocery,Completed,West,97.18,130.0,new | retail | discount,A
+REC-00788,2026-01-21T05:56:00,Electronics,Processing,South,181.56,81.0,retail | new | bulk | discount | priority,B
+REC-00182,2026-01-05T16:14:00,Grocery,Processing,West,469.8,175.0,priority | online | return | discount | bulk,B
+REC-00939,2026-01-25T03:03:00,Books,Completed,East,71.27,275.0,bulk | retail,D
+REC-00343,2026-01-09T19:31:00,Books,Processing,North,437.01,335.0,discount | retail,B
+REC-00439,2026-01-12T06:43:00,Grocery,Pending,North,320.08,403.0,return | bulk,D
+REC-00486,2026-01-13T11:42:00,Grocery,Completed,South,427.31,69.0,discount | bulk | online | retail | priority | return,
+REC-00770,2026-01-20T18:50:00,Grocery,Pending,South,931.36,270.0,return | discount | new | online | priority | retail,A
+REC-00146,2026-01-04T18:02:00,Furniture,Pending,North,302.83,404.0,discount,A
+REC-00467,2026-01-12T23:59:00,Grocery,Processing,East,714.49,306.0,bulk,B
+REC-00341,2026-01-09T18:17:00,Books,Pending,South,456.77,410.0,online,A
+REC-00723,2026-01-19T13:51:00,Books,Cancelled,South,618.68,187.0,priority | retail | new | bulk,C
+REC-01048,2026-01-27T22:16:00,Grocery,Processing,North,355.45,240.0,discount | retail | new | bulk | return | online,D
+REC-00885,2026-01-23T17:45:00,Clothing,Pending,North,991.17,229.0,bulk,D
+REC-00323,2026-01-09T07:11:00,Furniture,Processing,West,501.17,196.0,retail | priority | online | return | new | bulk,C
+REC-00817,2026-01-21T23:49:00,Books,Pending,West,507.61,10.0,return,B
+REC-00670,2026-01-18T05:10:00,Clothing,Pending,East,234.51,191.0,bulk | new | priority,C
+REC-01057,2026-01-28T03:49:00,Furniture,Processing,East,122.47,497.0,retail | online | discount | new | priority | bulk,D
+REC-00489,2026-01-13T13:33:00,Clothing,Pending,South,979.58,146.0,online | return | discount,D
+REC-01015,2026-01-27T01:55:00,Grocery,Pending,East,658.81,116.0,retail | return | new | bulk | discount | online,B
+REC-00516,2026-01-14T06:12:00,Furniture,Cancelled,North,490.45,225.0,online | discount | retail | priority | bulk,B
+REC-00190,2026-01-05T21:10:00,Grocery,Cancelled,East,562.25,188.0,priority | discount,D
+REC-00097,2026-01-03T11:49:00,Furniture,Processing,East,579.06,359.0,new | return | retail,C
+REC-00004,2026-01-01T02:28:00,Grocery,Completed,East,849.02,,bulk | new | retail,A
+REC-00652,2026-01-17T18:04:00,Grocery,Cancelled,South,463.16,100.0,online | bulk | priority | return | new | retail,A
+REC-01020,2026-01-27T05:00:00,Furniture,Completed,East,994.82,94.0,online | bulk | retail | discount,D
+REC-00295,2026-01-08T13:55:00,Books,Completed,East,934.59,68.0,bulk | discount | retail | online,B
+REC-00356,2026-01-10T03:32:00,Grocery,Pending,South,570.93,299.0,new,A
+REC-00209,2026-01-06T08:53:00,Grocery,Completed,South,981.87,245.0,priority | new | online,D
+REC-00912,2026-01-24T10:24:00,Furniture,Processing,West,428.47,313.0,retail | priority | bulk | new | return | online,A
+REC-00777,2026-01-20T23:09:00,Books,Cancelled,North,439.46,10.0,retail,A
+REC-00508,2026-01-14T01:16:00,Electronics,Processing,South,200.27,431.0,bulk | retail | new,A
+REC-00275,2026-01-08T01:35:00,Books,Completed,North,275.21,279.0,discount | new | retail,B
+REC-00226,2026-01-06T19:22:00,Grocery,Cancelled,West,414.18,154.0,priority | discount | retail | bulk,B
+REC-00667,2026-01-18T03:19:00,Grocery,Pending,South,525.48,322.0,online,D
+REC-00865,2026-01-23T05:25:00,Clothing,Cancelled,West,718.49,254.0,online | discount | retail | new,B
+REC-00402,2026-01-11T07:54:00,Books,Processing,North,858.02,229.0,new | retail | bulk,A
+REC-00415,2026-01-11T15:55:00,Electronics,Cancelled,South,756.06,17.0,bulk | retail | new,B
+REC-00744,2026-01-20T02:48:00,Books,Completed,North,166.24,265.0,bulk | return | priority | retail | discount | online,D
+REC-00790,2026-01-21T07:10:00,Electronics,Cancelled,West,122.83,117.0,discount,B
+REC-00104,2026-01-03T16:08:00,Electronics,Cancelled,South,651.18,326.0,return | online | retail | new,B
+REC-00545,2026-01-15T00:05:00,Electronics,Processing,North,75.93,339.0,return | bulk | online,A
+REC-00951,2026-01-25T10:27:00,Electronics,Processing,West,282.46,335.0,online | new | return | discount,A
+REC-00245,2026-01-07T07:05:00,Books,Cancelled,West,758.05,72.0,return | new | discount | online | bulk | retail,D
+REC-00273,2026-01-08T00:21:00,Grocery,Processing,West,687.85,213.0,bulk | retail | return | priority | new | online,B
+REC-00990,2026-01-26T10:30:00,Books,Processing,North,311.25,138.0,online | bulk | retail,
+REC-00037,2026-01-01T22:49:00,Grocery,Cancelled,East,865.71,,online | return | discount,D
+REC-00702,2026-01-19T00:54:00,Furniture,Processing,East,701.15,95.0,return | new | priority | online,
+REC-00983,2026-01-26T06:11:00,Clothing,Completed,West,494.18,254.0,return | priority | online | retail | discount | bulk,B
+REC-01055,2026-01-28T02:35:00,Grocery,Processing,South,965.93,224.0,return | discount | retail,A
+REC-00981,2026-01-26T04:57:00,Grocery,Processing,South,148.48,383.0,new | online | priority | bulk,
+REC-00255,2026-01-07T13:15:00,Clothing,Processing,South,307.43,309.0,priority | retail | online | bulk | return | discount,C
+REC-00932,2026-01-24T22:44:00,Clothing,Processing,South,610.7,205.0,discount | new | online | retail | priority | return,D
+REC-00052,2026-01-02T08:04:00,Furniture,Completed,West,,340.0,new,D
+REC-00112,2026-01-03T21:04:00,Furniture,Completed,East,792.08,122.0,online | new | priority | bulk | return,B
+REC-00444,2026-01-12T09:48:00,Furniture,Processing,North,402.82,258.0,return,B
+REC-00532,2026-01-14T16:04:00,Books,Pending,North,726.34,406.0,priority | retail | discount | new,C
+REC-00861,2026-01-23T02:57:00,Electronics,Completed,South,883.9,67.0,priority | discount,D
+REC-00940,2026-01-25T03:40:00,Clothing,Cancelled,South,524.55,309.0,priority | new | retail | return | online,D
+REC-00543,2026-01-14T22:51:00,Clothing,Processing,West,32.52,108.0,discount | priority | return | online | retail | bulk,B
+REC-00283,2026-01-08T06:31:00,Grocery,Pending,West,275.85,425.0,online | discount | return,B
+REC-00609,2026-01-16T15:33:00,Clothing,Completed,West,962.12,41.0,return | bulk,C
+REC-00181,2026-01-05T15:37:00,Grocery,Cancelled,East,488.12,413.0,retail | online | bulk | new | return | discount,B
+REC-00893,2026-01-23T22:41:00,Grocery,Pending,West,822.22,431.0,priority | new,A
+REC-00194,2026-01-05T23:38:00,Grocery,Cancelled,North,600.94,136.0,bulk | discount | return | priority | online | new,D
+REC-00302,2026-01-08T18:14:00,Clothing,Pending,East,735.61,61.0,online,D
+REC-00199,2026-01-06T02:43:00,Furniture,Cancelled,East,707.85,354.0,retail | online | bulk | return | discount | priority,C
+REC-00433,2026-01-12T03:01:00,Electronics,Pending,North,51.36,294.0,retail | discount | return | new | priority,B
+REC-00392,2026-01-11T01:44:00,Electronics,Cancelled,South,462.18,152.0,retail | new | return,B
+REC-00665,2026-01-18T02:05:00,Grocery,Cancelled,West,624.74,410.0,return | new | priority | retail | bulk | online,D
+REC-00922,2026-01-24T16:34:00,Grocery,Cancelled,North,987.16,418.0,new | bulk | return | retail,D
+REC-00101,2026-01-03T14:17:00,Furniture,Cancelled,East,832.17,132.0,bulk | online | return | new,D
+REC-00379,2026-01-10T17:43:00,Clothing,Pending,East,638.15,3.0,online | priority | return | discount,D
+REC-00280,2026-01-08T04:40:00,Furniture,Cancelled,South,763.86,347.0,retail | priority | discount | online,D
+REC-00452,2026-01-12T14:44:00,Grocery,Processing,South,594.88,332.0,new | priority | bulk | return,B
+REC-00055,2026-01-02T09:55:00,Furniture,Completed,North,,487.0,priority | new,B
+REC-00342,2026-01-09T18:54:00,Clothing,Cancelled,North,83.46,88.0,priority | return | new | discount,
+REC-00521,2026-01-14T09:17:00,Electronics,Pending,South,874.76,104.0,retail,B
+REC-00710,2026-01-19T05:50:00,Clothing,Processing,West,987.65,262.0,priority | retail | new,A
+REC-00515,2026-01-14T05:35:00,Grocery,Pending,East,981.86,404.0,bulk | online | retail | priority | new | discount,C
+REC-00407,2026-01-11T10:59:00,Books,Pending,South,129.54,437.0,priority | retail | bulk | online,A
+REC-00155,2026-01-04T23:35:00,Furniture,Pending,West,120.07,148.0,online | new,A
+REC-00771,2026-01-20T19:27:00,Grocery,Cancelled,South,984.34,351.0,bulk | priority | discount,D
+REC-00442,2026-01-12T08:34:00,Clothing,Completed,North,893.18,435.0,return | new | discount | retail | online,B
+REC-00363,2026-01-10T07:51:00,Electronics,Processing,North,918.85,361.0,online | bulk,D
+REC-00087,2026-01-03T05:39:00,Furniture,Processing,North,324.99,243.0,bulk | retail | return | priority | discount | new,B
+REC-00564,2026-01-15T11:48:00,Clothing,Completed,West,729.61,500.0,discount | priority | retail | bulk | new,B
+REC-00122,2026-01-04T03:14:00,Books,Cancelled,North,764.98,294.0,bulk | retail,A
+REC-00272,2026-01-07T23:44:00,Furniture,Cancelled,West,623.22,444.0,new | retail | priority,B
+REC-00986,2026-01-26T08:02:00,Furniture,Cancelled,North,865.53,359.0,return | retail,B
+REC-00745,2026-01-20T03:25:00,Furniture,Cancelled,South,690.59,424.0,bulk | online | priority,A
+REC-01044,2026-01-27T19:48:00,Grocery,Cancelled,West,978.7,391.0,return | priority | new | retail,
+REC-00797,2026-01-21T11:29:00,Furniture,Pending,West,419.28,210.0,bulk | discount | online | new,D
+REC-00488,2026-01-13T12:56:00,Clothing,Cancelled,East,366.7,286.0,online | new | retail,A
+REC-00855,2026-01-22T23:15:00,Furniture,Pending,West,627.68,123.0,return | online | retail | priority,
+REC-00274,2026-01-08T00:58:00,Clothing,Completed,East,232.59,148.0,bulk | retail,D
+REC-00192,2026-01-05T22:24:00,Furniture,Pending,East,932.06,164.0,retail | discount,C
+REC-00814,2026-01-21T21:58:00,Books,Processing,West,670.55,77.0,online | new | discount | retail | priority | return,D
+REC-00886,2026-01-23T18:22:00,Books,Pending,East,911.2,451.0,retail | bulk | discount | new,A
+REC-00800,2026-01-21T13:20:00,Clothing,Completed,East,901.21,313.0,return | retail,D
+REC-00113,2026-01-03T21:41:00,Grocery,Completed,North,481.48,399.0,discount | bulk | new,D
+REC-00110,2026-01-03T19:50:00,Electronics,Pending,South,814.92,120.0,bulk | priority | discount,A
+REC-00897,2026-01-24T01:09:00,Furniture,Pending,East,909.67,103.0,new,D
+,2026-01-01T00:00:00,Electronics,Pending,North,635.13,402.0,bulk | return | online | priority,
+REC-00105,2026-01-03T16:45:00,Electronics,Completed,East,995.97,60.0,priority,B
+REC-00664,2026-01-18T01:28:00,Clothing,Cancelled,West,284.37,33.0,online | retail | return,A
+REC-00968,2026-01-25T20:56:00,Grocery,Pending,East,19.4,263.0,priority | return | bulk | discount | retail | online,A
+REC-00315,2026-01-09T02:15:00,Clothing,Pending,North,944.12,70.0,new | priority | bulk | return | retail,
+,2026-01-01T00:00:00,Grocery,Processing,West,17.53,192.0,discount | online,
+REC-00169,2026-01-05T08:13:00,Grocery,Cancelled,East,449.5,40.0,priority | discount | online | retail | bulk,C
+REC-01021,2026-01-27T05:37:00,Grocery,Cancelled,South,804.12,335.0,retail | bulk,D
+REC-00942,2026-01-25T04:54:00,Clothing,Completed,East,996.88,362.0,retail | return | priority | bulk | discount,D
+REC-00071,2026-01-02T19:47:00,Books,Completed,South,629.26,136.0,new | priority | return | discount | online | bulk,B
+REC-00765,2026-01-20T15:45:00,Clothing,Pending,South,864.65,411.0,online | bulk | new | discount | return | priority,
+REC-00873,2026-01-23T10:21:00,Clothing,Cancelled,East,785.3,207.0,bulk | discount | new | retail,
+REC-00208,2026-01-06T08:16:00,Furniture,Completed,East,792.86,291.0,bulk | priority | return | retail | discount | online,A
+REC-00526,2026-01-14T12:22:00,Grocery,Processing,North,175.14,93.0,retail | discount | online | priority | return,D
+REC-00636,2026-01-17T08:12:00,Clothing,Completed,East,789.9,22.0,new | priority | discount | retail,B
+REC-00913,2026-01-24T11:01:00,Clothing,Pending,South,264.72,238.0,retail | online | bulk,D
+REC-01019,2026-01-27T04:23:00,Furniture,Pending,East,156.3,229.0,bulk | retail | new | discount | online | priority,C
+REC-00373,2026-01-10T14:01:00,Clothing,Pending,West,907.46,344.0,discount | online | priority,B
+REC-00225,2026-01-06T18:45:00,Grocery,Cancelled,East,70.35,486.0,return | priority | retail | discount | new,
+REC-00134,2026-01-04T10:38:00,Furniture,Cancelled,South,85.62,325.0,discount,B
+REC-00109,2026-01-03T19:13:00,Electronics,Processing,North,666.14,329.0,discount | new | return | online | bulk | retail,B
+REC-00517,2026-01-14T06:49:00,Books,Cancelled,East,735.08,141.0,bulk | discount | priority | new | online,B
+REC-00158,2026-01-05T01:26:00,Grocery,Processing,North,639.31,192.0,return | new | online,A
+REC-00672,2026-01-18T06:24:00,Furniture,Completed,North,993.84,295.0,retail | online,C
+REC-00465,2026-01-12T22:45:00,Clothing,Completed,South,395.21,326.0,bulk,A
+REC-00726,2026-01-19T15:42:00,Books,Cancelled,West,666.82,161.0,retail | bulk,C
+REC-00320,2026-01-09T05:20:00,Grocery,Completed,South,130.24,32.0,priority | bulk,D
+REC-00869,2026-01-23T07:53:00,Grocery,Cancelled,West,323.85,196.0,priority,D
+REC-00527,2026-01-14T12:59:00,Clothing,Cancelled,East,846.41,212.0,retail | return | online | priority | discount | new,D
+,,,,,,,,
+REC-00605,2026-01-16T13:05:00,Furniture,Pending,West,844.89,185.0,priority | online | bulk | discount,A
+REC-00214,2026-01-06T11:58:00,Electronics,Completed,North,830.49,463.0,priority | discount | return | bulk | new,C
+REC-00349,2026-01-09T23:13:00,Grocery,Cancelled,South,838.71,289.0,priority,A
+REC-00849,2026-01-22T19:33:00,Books,Pending,North,111.66,305.0,new | discount | priority | return | online | retail,C
+REC-00500,2026-01-13T20:20:00,Books,Completed,West,947.49,245.0,new | retail | online,B
+REC-00193,2026-01-05T23:01:00,Books,Cancelled,West,711.65,154.0,bulk | new | online | discount,A
+REC-00950,2026-01-25T09:50:00,Grocery,Processing,East,691.1,489.0,return | bulk,D
+REC-00480,2026-01-13T08:00:00,Grocery,Cancelled,West,191.04,392.0,online | retail | priority | discount | new,D
+REC-00222,2026-01-06T16:54:00,Books,Completed,South,214.02,52.0,new | retail | discount | bulk | return,A
+REC-00687,2026-01-18T15:39:00,Books,Processing,West,869.66,322.0,retail | return | new | online | bulk | discount,C
+REC-00014,2026-01-01T08:38:00,Clothing,Pending,North,,291.0,new,D
+REC-00947,2026-01-25T07:59:00,Electronics,Cancelled,North,681.53,440.0,retail | bulk,B
+REC-00062,2026-01-02T14:14:00,Clothing,Cancelled,East,560.23,,new | priority,D
+REC-00507,2026-01-14T00:39:00,Grocery,Completed,East,89.42,385.0,new | online,D
+REC-00826,2026-01-22T05:22:00,Books,Processing,North,10.99,238.0,online | return | priority | new | retail,D
+REC-00080,2026-01-03T01:20:00,Books,Processing,West,63.66,266.0,discount | retail | return,A
+REC-00712,2026-01-19T07:04:00,Electronics,Processing,North,972.35,196.0,return | online | priority | bulk | retail,A
+REC-01029,2026-01-27T10:33:00,Grocery,Completed,East,120.15,31.0,new | discount | priority | return | bulk | retail,D
+REC-00753,2026-01-20T08:21:00,Electronics,Cancelled,South,476.22,182.0,return | discount | new | bulk | priority,D
+REC-00663,2026-01-18T00:51:00,Furniture,Cancelled,South,544.24,333.0,return | discount | priority | bulk,C
+REC-00676,2026-01-18T08:52:00,Grocery,Completed,South,681.23,60.0,new | retail | discount,B
+REC-00249,2026-01-07T09:33:00,Electronics,Cancelled,West,366.32,139.0,priority,A
+REC-00572,2026-01-15T16:44:00,Books,Completed,East,476.11,63.0,bulk | online | return | retail | discount | new,B
+REC-01008,2026-01-26T21:36:00,Clothing,Completed,East,171.29,91.0,return | discount | priority | new,
+REC-00085,2026-01-03T04:25:00,Books,Cancelled,North,290.01,153.0,discount | return | retail | priority | bulk,D
+REC-00729,2026-01-19T17:33:00,Grocery,Cancelled,North,637.59,434.0,online | bulk | priority | return,
+REC-00304,2026-01-08T19:28:00,Clothing,Pending,East,775.6,458.0,return | bulk | new | priority | online,A
+REC-00785,2026-01-21T04:05:00,Books,Completed,East,893.95,214.0,new | retail | discount | online,D
+REC-00825,2026-01-22T04:45:00,Books,Processing,West,93.07,326.0,priority | bulk | online | return | new,D
+REC-00095,2026-01-03T10:35:00,Clothing,Processing,East,670.17,461.0,online | return | discount | priority,A
+REC-00844,2026-01-22T16:28:00,Electronics,Processing,North,629.1,297.0,new,A
+REC-00495,2026-01-13T17:15:00,Books,Pending,North,658.28,454.0,online | priority | return | bulk,
+REC-00749,2026-01-20T05:53:00,Furniture,Pending,East,295.08,254.0,priority | retail | bulk | discount,C
+REC-00792,2026-01-21T08:24:00,Furniture,Completed,North,927.37,225.0,bulk | new | return | discount,
+REC-00955,2026-01-25T12:55:00,Furniture,Pending,North,559.17,410.0,new | bulk | priority,B
+REC-00288,2026-01-08T09:36:00,Books,Processing,North,17.98,176.0,bulk,
+REC-00502,2026-01-13T21:34:00,Furniture,Cancelled,North,428.02,123.0,bulk | discount | online | return | retail,C
+REC-00678,2026-01-18T10:06:00,Electronics,Processing,North,976.08,202.0,retail | online,A
+REC-00490,2026-01-13T14:10:00,Grocery,Completed,West,617.53,238.0,priority | bulk | online | retail | discount | return,A
+REC-00592,2026-01-16T05:04:00,Grocery,Pending,North,814.72,471.0,retail | new | bulk | online | discount | priority,D
+REC-00247,2026-01-07T08:19:00,Furniture,Cancelled,West,437.53,349.0,return | retail | new | online | discount,A
+REC-00890,2026-01-23T20:50:00,Electronics,Completed,East,416.0,85.0,priority | discount | new,D
+REC-00535,2026-01-14T17:55:00,Clothing,Pending,South,60.01,375.0,retail | discount | return | new,B
+REC-00966,2026-01-25T19:42:00,Books,Processing,North,533.67,359.0,bulk | online | discount | return | retail,A
+REC-00685,2026-01-18T14:25:00,Clothing,Cancelled,West,132.94,341.0,retail | priority | bulk,B
+REC-00458,2026-01-12T18:26:00,Grocery,Processing,East,876.08,358.0,retail | priority | bulk | discount | return,A
+REC-00653,2026-01-17T18:41:00,Clothing,Pending,North,853.13,235.0,priority | online | bulk | return,B
+REC-00424,2026-01-11T21:28:00,Grocery,Pending,South,959.31,350.0,retail | new | bulk,C
+REC-00599,2026-01-16T09:23:00,Clothing,Processing,North,602.28,351.0,bulk | retail | online | return | discount,A
+REC-00875,2026-01-23T11:35:00,Clothing,Completed,East,847.34,220.0,retail | priority | bulk | discount | online | new,C
+REC-00152,2026-01-04T21:44:00,Electronics,Processing,North,402.49,192.0,retail | new,C
+REC-00964,2026-01-25T18:28:00,Clothing,Cancelled,East,154.87,409.0,online | new,A
+REC-00130,2026-01-04T08:10:00,Furniture,Pending,West,537.26,118.0,discount | return | online | new | priority,A
+REC-00933,2026-01-24T23:21:00,Clothing,Pending,South,871.16,449.0,bulk | return | discount | new | retail,D
+REC-00472,2026-01-13T03:04:00,Grocery,Completed,East,183.28,260.0,discount,A
+REC-00598,2026-01-16T08:46:00,Electronics,Processing,North,596.24,238.0,discount | new | retail,B
+REC-00142,2026-01-04T15:34:00,Grocery,Cancelled,North,791.33,332.0,new | online | bulk,D
+REC-00843,2026-01-22T15:51:00,Clothing,Pending,North,478.84,491.0,bulk | new | online,B
+REC-00716,2026-01-19T09:32:00,Books,Processing,West,481.15,438.0,discount | new,D
+REC-00277,2026-01-08T02:49:00,Furniture,Pending,East,862.44,313.0,retail | priority | discount | return | new | online,A
+REC-00389,2026-01-10T23:53:00,Clothing,Completed,North,502.76,312.0,bulk | online,B
+REC-00811,2026-01-21T20:07:00,Grocery,Completed,South,150.72,302.0,new | online | return | priority,B
+REC-00867,2026-01-23T06:39:00,Books,Pending,East,261.98,44.0,bulk | new,C
+REC-00834,2026-01-22T10:18:00,Clothing,Pending,North,818.12,321.0,bulk | return | priority,B
+REC-00338,2026-01-09T16:26:00,Clothing,Pending,North,823.45,344.0,return | online | retail | new | priority | discount,B
+REC-00271,2026-01-07T23:07:00,Grocery,Pending,West,428.81,250.0,discount | return | priority | bulk | retail | online,B
+REC-00935,2026-01-25T00:35:00,Furniture,Pending,South,755.72,338.0,new | bulk | retail | return | discount | priority,D
+REC-00312,2026-01-09T00:24:00,Electronics,Completed,South,898.31,267.0,return | online | retail | new,A
+REC-00050,2026-01-02T06:50:00,Grocery,Processing,North,858.16,,retail | bulk | new | online | priority,D
+REC-00114,2026-01-03T22:18:00,Books,Pending,North,729.97,466.0,discount | online | retail | new | bulk | priority,D
+,,,,,,,,
+REC-00804,2026-01-21T15:48:00,Electronics,Completed,North,454.25,294.0,new | retail | online | priority | discount | bulk,C
+REC-00266,2026-01-07T20:02:00,Grocery,Pending,West,633.46,96.0,return | retail | bulk | new | online | discount,D
+REC-00054,2026-01-02T09:18:00,Clothing,Processing,East,836.56,,return,
+REC-00991,2026-01-26T11:07:00,Clothing,Completed,South,50.48,27.0,return | online | priority | bulk | discount | retail,A
+REC-00006,2026-01-01T03:42:00,Electronics,Pending,North,,233.0,bulk | online | priority | return | discount | new,C
+REC-00551,2026-01-15T03:47:00,Grocery,Pending,South,432.2,160.0,online | retail | discount | priority | new,B
+REC-01017,2026-01-27T03:09:00,Electronics,Pending,South,434.34,172.0,priority | return | retail | bulk | online,
+REC-00378,2026-01-10T17:06:00,Grocery,Processing,South,323.22,367.0,bulk | new,
+REC-00832,2026-01-22T09:04:00,Grocery,Completed,East,972.32,193.0,online | retail | priority | new | return,D
+REC-00852,2026-01-22T21:24:00,Clothing,Cancelled,North,522.5,337.0,priority | new | bulk | return | discount | online,B
+REC-00196,2026-01-06T00:52:00,Furniture,Completed,West,320.56,78.0,return | priority | retail | discount,A
+REC-00091,2026-01-03T08:07:00,Books,Completed,South,634.85,472.0,priority | return | new,D
+REC-00175,2026-01-05T11:55:00,Electronics,Cancelled,West,999.6,369.0,discount | retail | return | new,B
+REC-00232,2026-01-06T23:04:00,Electronics,Processing,East,915.19,190.0,retail | new | discount,B
+REC-00447,2026-01-12T11:39:00,Books,Cancelled,West,474.98,233.0,new,C
+REC-00742,2026-01-20T01:34:00,Electronics,Pending,East,511.27,181.0,discount | return | bulk | online,D
+REC-00963,2026-01-25T17:51:00,Clothing,Completed,North,687.14,209.0,online,
+REC-00980,2026-01-26T04:20:00,Grocery,Cancelled,East,370.85,457.0,discount | online,A
+REC-00108,2026-01-03T18:36:00,Clothing,Completed,East,549.02,331.0,new | retail | online,
+REC-00143,2026-01-04T16:11:00,Clothing,Cancelled,South,340.03,299.0,priority | online | return | retail | new | discount,C
+REC-01065,2026-01-28T08:45:00,Grocery,Pending,South,779.11,283.0,new | priority | retail | bulk,C
+REC-00846,2026-01-22T17:42:00,Electronics,Processing,North,308.46,321.0,new | bulk | return | discount,
+REC-00866,2026-01-23T06:02:00,Furniture,Pending,West,864.54,203.0,online | retail,D
+REC-00230,2026-01-06T21:50:00,Clothing,Cancelled,North,219.69,98.0,new | return | retail | priority | online | bulk,D
+REC-00030,2026-01-01T18:30:00,Clothing,Processing,East,906.28,,new,D
+REC-00944,2026-01-25T06:08:00,Furniture,Completed,West,344.04,348.0,online | retail | return | new,C
+REC-00633,2026-01-17T06:21:00,Furniture,Pending,North,967.84,339.0,online | return,D
+REC-01007,2026-01-26T20:59:00,Furniture,Processing,South,817.44,91.0,discount | retail,B
+REC-00125,2026-01-04T05:05:00,Grocery,Processing,West,347.49,190.0,return | online | discount,A
+REC-00657,2026-01-17T21:09:00,Furniture,Completed,North,696.23,209.0,priority | online,
+REC-00868,2026-01-23T07:16:00,Grocery,Cancelled,South,588.12,239.0,discount | online | retail | bulk | priority,D
+REC-00466,2026-01-12T23:22:00,Furniture,Processing,West,97.26,135.0,online | new,A
+REC-01041,2026-01-27T17:57:00,Grocery,Pending,South,997.04,311.0,priority,D
+REC-00306,2026-01-08T20:42:00,Clothing,Pending,West,916.7,164.0,bulk | new | discount,
+REC-00403,2026-01-11T08:31:00,Grocery,Processing,North,561.56,1.0,bulk,C
+REC-00049,2026-01-02T06:13:00,Grocery,Pending,South,,209.0,discount | retail | return,A
+REC-00628,2026-01-17T03:16:00,Books,Completed,West,718.25,53.0,new,A
+,2026-01-01T00:00:00,Clothing,Pending,North,102.33,224.0,return,
+REC-00321,2026-01-09T05:57:00,Clothing,Completed,East,918.25,39.0,new,B
+REC-00794,2026-01-21T09:38:00,Grocery,Processing,North,162.75,187.0,bulk | priority | new,B
+REC-00570,2026-01-15T15:30:00,Furniture,Pending,East,614.98,355.0,discount | bulk | return | priority | retail | online,A
+REC-00082,2026-01-03T02:34:00,Books,Completed,West,102.28,431.0,retail,A
+REC-00410,2026-01-11T12:50:00,Electronics,Processing,East,509.07,197.0,discount | return | priority | online,D
+REC-01033,2026-01-27T13:01:00,Grocery,Pending,East,117.32,40.0,discount | online | new,B
+REC-00772,2026-01-20T20:04:00,Clothing,Completed,North,918.13,263.0,discount,D
+REC-01064,2026-01-28T08:08:00,Books,Processing,North,501.44,385.0,discount | new | retail | return | online,C
+REC-00917,2026-01-24T13:29:00,Furniture,Processing,East,773.56,385.0,online | discount | retail | bulk | return | new,D
+REC-00309,2026-01-08T22:33:00,Books,Pending,West,374.59,498.0,bulk | priority | discount | return,B
+,2026-01-01T00:00:00,Books,Pending,North,621.92,279.0,discount,
+REC-00954,2026-01-25T12:18:00,Books,Processing,North,523.71,300.0,return | bulk | new | priority | online,
+REC-00850,2026-01-22T20:10:00,Grocery,Processing,West,194.06,71.0,new,B
+REC-00098,2026-01-03T12:26:00,Electronics,Completed,West,834.51,463.0,bulk | priority | discount,C
+REC-00482,2026-01-13T09:14:00,Clothing,Completed,North,677.36,195.0,new | online | return | discount | bulk,C
+REC-00072,2026-01-02T20:24:00,Electronics,Processing,West,692.48,241.0,new | priority | online,
+REC-00017,2026-01-01T10:29:00,Clothing,Completed,South,,4.0,return,A
+REC-00989,2026-01-26T09:53:00,Electronics,Completed,West,413.22,157.0,return | priority | bulk | online | discount | retail,A
+REC-00346,2026-01-09T21:22:00,Grocery,Completed,East,825.66,321.0,retail | priority | new | discount | bulk,B
+REC-00041,2026-01-02T01:17:00,Clothing,Processing,East,,99.0,return | retail | priority | online,D
+REC-00541,2026-01-14T21:37:00,Books,Pending,West,54.43,419.0,priority | return,C
+REC-00547,2026-01-15T01:19:00,Furniture,Pending,West,565.08,365.0,new,B
+REC-00038,2026-01-01T23:26:00,Electronics,Completed,East,186.78,,new | bulk | discount,D
+REC-00413,2026-01-11T14:41:00,Books,Cancelled,North,763.17,288.0,discount | bulk | retail | online,D
+REC-00862,2026-01-23T03:34:00,Clothing,Cancelled,West,977.21,126.0,bulk,B
+REC-00135,2026-01-04T11:15:00,Clothing,Cancelled,South,243.91,75.0,priority | bulk | discount,
+REC-00904,2026-01-24T05:28:00,Grocery,Pending,North,240.28,316.0,online,B
+REC-00473,2026-01-13T03:41:00,Books,Cancelled,East,947.55,412.0,online | discount | return | bulk | retail,D
+REC-00005,2026-01-01T03:05:00,Electronics,Cancelled,East,581.58,,new,B
+REC-00590,2026-01-16T03:50:00,Books,Processing,North,138.77,242.0,new | bulk | retail | return | discount | priority,D
+REC-00877,2026-01-23T12:49:00,Grocery,Processing,West,765.21,354.0,online | bulk | discount | new | return,A
+REC-00803,2026-01-21T15:11:00,Electronics,Cancelled,South,833.91,156.0,retail | discount | new | return | priority | online,C
+REC-00660,2026-01-17T23:00:00,Electronics,Completed,West,894.5,171.0,new | online | retail | return | discount,B
+REC-00019,2026-01-01T11:43:00,Furniture,Processing,West,,50.0,retail | online | bulk | discount | priority | new,A
+REC-00292,2026-01-08T12:04:00,Electronics,Pending,North,593.68,197.0,retail | online | priority,B
+REC-00022,2026-01-01T13:34:00,Grocery,Processing,West,,206.0,priority,D
+REC-00591,2026-01-16T04:27:00,Furniture,Processing,East,319.32,419.0,return | bulk,A
+REC-00243,2026-01-07T05:51:00,Books,Processing,East,56.1,39.0,online | discount | return | new | retail | priority,
+REC-01012,2026-01-27T00:04:00,Furniture,Pending,West,762.08,457.0,bulk | priority | online | discount,D
+REC-00606,2026-01-16T13:42:00,Electronics,Completed,South,724.13,250.0,retail | priority | new | return | online | bulk,D
+REC-00335,2026-01-09T14:35:00,Clothing,Pending,East,231.0,302.0,retail | online,C
+REC-00616,2026-01-16T19:52:00,Furniture,Completed,East,984.23,496.0,discount | priority,D
+REC-00176,2026-01-05T12:32:00,Clothing,Completed,West,471.17,265.0,priority | discount | return,B
+REC-00464,2026-01-12T22:08:00,Furniture,Completed,South,452.13,359.0,new | priority,D
+REC-00128,2026-01-04T06:56:00,Books,Cancelled,North,228.31,307.0,new,B
+REC-00123,2026-01-04T03:51:00,Books,Cancelled,North,188.61,360.0,online | bulk | new,B
+REC-00931,2026-01-24T22:07:00,Books,Processing,South,13.1,327.0,new | return | online,A
+REC-00282,2026-01-08T05:54:00,Clothing,Processing,West,334.02,2.0,new | return | retail | online | bulk | priority,B
+REC-01059,2026-01-28T05:03:00,Clothing,Pending,South,972.03,296.0,online,C
+REC-00511,2026-01-14T03:07:00,Clothing,Processing,East,206.74,455.0,bulk,B
+REC-00506,2026-01-14T00:02:00,Furniture,Completed,South,24.58,112.0,retail | online | bulk,C
+REC-00822,2026-01-22T02:54:00,Electronics,Cancelled,South,418.69,166.0,retail | new | return,B
+REC-00051,2026-01-02T07:27:00,Books,Pending,West,227.23,,new | retail | online | return,B
+REC-00202,2026-01-06T04:34:00,Furniture,Completed,South,250.03,343.0,priority | return | bulk | new | retail,D
+REC-00203,2026-01-06T05:11:00,Clothing,Processing,North,684.38,71.0,discount,B
+REC-00328,2026-01-09T10:16:00,Electronics,Processing,East,769.17,120.0,new | priority,B
+REC-00833,2026-01-22T09:41:00,Clothing,Pending,West,19.27,381.0,bulk,C
+REC-00326,2026-01-09T09:02:00,Books,Completed,West,784.1,184.0,discount | retail | online | bulk,D
+REC-00446,2026-01-12T11:02:00,Furniture,Processing,South,72.23,190.0,new | return,B
+REC-00775,2026-01-20T21:55:00,Electronics,Completed,West,877.99,153.0,discount | return | retail,D
+REC-00699,2026-01-18T23:03:00,Books,Pending,South,673.89,15.0,priority,C
+REC-00432,2026-01-12T02:24:00,Grocery,Pending,South,145.02,201.0,online | return | priority | bulk | retail,
+REC-00662,2026-01-18T00:14:00,Clothing,Cancelled,South,651.69,361.0,discount,B
+REC-00915,2026-01-24T12:15:00,Books,Cancelled,West,410.51,213.0,return | online | retail | discount,C
+REC-00588,2026-01-16T02:36:00,Clothing,Completed,North,958.72,287.0,new | priority | discount | online | retail,C
+REC-00077,2026-01-02T23:29:00,Clothing,Completed,South,475.8,334.0,online | priority | discount | retail,D
+REC-00688,2026-01-18T16:16:00,Furniture,Completed,South,326.48,450.0,priority | online | bulk | new | discount | return,D
+REC-00881,2026-01-23T15:17:00,Clothing,Pending,South,298.19,269.0,retail,A
+REC-00827,2026-01-22T05:59:00,Clothing,Cancelled,West,999.25,432.0,priority | discount | return | online | new | retail,A
+REC-01023,2026-01-27T06:51:00,Clothing,Completed,South,993.97,9.0,discount | retail | priority,A
+REC-00623,2026-01-17T00:11:00,Furniture,Cancelled,East,201.15,13.0,new | bulk | discount | priority | online,A
+REC-00734,2026-01-19T20:38:00,Furniture,Pending,North,575.26,257.0,discount,C
+REC-00285,2026-01-08T07:45:00,Grocery,Completed,North,930.14,81.0,retail | new | bulk | priority,B
+REC-00575,2026-01-15T18:35:00,Clothing,Pending,North,127.03,239.0,bulk | new | priority | retail | discount | return,C
+REC-00106,2026-01-03T17:22:00,Grocery,Processing,East,673.78,381.0,discount | retail | bulk | priority | return | new,D
+REC-00223,2026-01-06T17:31:00,Grocery,Processing,South,544.36,387.0,priority,C
+REC-00540,2026-01-14T21:00:00,Furniture,Cancelled,East,597.94,13.0,priority | online | discount,
+REC-00218,2026-01-06T14:26:00,Grocery,Pending,South,768.17,374.0,retail | online | bulk | discount | priority | return,A
+REC-00617,2026-01-16T20:29:00,Grocery,Processing,South,664.06,372.0,priority | bulk | discount | online | new | return,A
+,,,,,,,,
+REC-01061,2026-01-28T06:17:00,Grocery,Processing,West,358.21,425.0,retail | discount | online | new | bulk,D
+REC-00068,2026-01-02T17:56:00,Grocery,Processing,West,,495.0,online,D
+REC-01031,2026-01-27T11:47:00,Furniture,Pending,West,622.85,113.0,priority | return | discount | new,D
+REC-00239,2026-01-07T03:23:00,Furniture,Completed,North,529.14,124.0,discount | bulk,C
+REC-00921,2026-01-24T15:57:00,Grocery,Completed,North,639.82,398.0,bulk | priority | online,B
+REC-00815,2026-01-21T22:35:00,Clothing,Completed,West,738.55,331.0,bulk,B
+REC-00582,2026-01-15T22:54:00,Grocery,Completed,West,878.28,191.0,bulk | online | priority | return,B
+REC-00477,2026-01-13T06:09:00,Electronics,Pending,West,320.73,112.0,online | priority | return | retail | bulk,
+REC-00219,2026-01-06T15:03:00,Books,Pending,East,127.45,276.0,discount | priority | return | new,A
+REC-00337,2026-01-09T15:49:00,Books,Pending,North,937.32,73.0,return | new | priority,C
+REC-00735,2026-01-19T21:15:00,Grocery,Completed,South,603.82,396.0,online | discount | retail,B
+REC-00012,2026-01-01T07:24:00,Electronics,Cancelled,West,,2.0,return | online | discount | priority | bulk | new,C
+REC-00705,2026-01-19T02:45:00,Electronics,Processing,East,462.38,377.0,return | retail | priority,D
+REC-01038,2026-01-27T16:06:00,Books,Pending,North,591.3,196.0,discount | new | online | priority,B
+REC-00010,2026-01-01T06:10:00,Books,Processing,East,227.13,,retail | new | return | discount | bulk,B
+REC-00126,2026-01-04T05:42:00,Electronics,Pending,South,756.89,26.0,new | online | retail | discount | priority | return,
+REC-00322,2026-01-09T06:34:00,Grocery,Pending,North,906.03,425.0,new | bulk | retail,A
+REC-00799,2026-01-21T12:43:00,Electronics,Pending,North,977.96,366.0,discount | online | retail | bulk | return | priority,C
+REC-00149,2026-01-04T19:53:00,Furniture,Cancelled,West,467.06,145.0,discount | bulk | retail | priority,B
+REC-00971,2026-01-25T22:47:00,Electronics,Pending,North,173.46,30.0,return,C
+REC-00381,2026-01-10T18:57:00,Clothing,Completed,East,759.28,272.0,new | return,A
+REC-00673,2026-01-18T07:01:00,Furniture,Pending,North,668.9,177.0,online | retail,B
+REC-00221,2026-01-06T16:17:00,Furniture,Cancelled,South,938.04,372.0,new,D
+REC-00075,2026-01-02T22:15:00,Grocery,Completed,West,691.79,359.0,online | discount | return | retail,D
+REC-00367,2026-01-10T10:19:00,Furniture,Cancelled,West,518.15,443.0,new | retail | priority | discount | online | bulk,B
+REC-00810,2026-01-21T19:30:00,Clothing,Cancelled,North,527.55,61.0,online | bulk | return,
+REC-01011,2026-01-26T23:27:00,Furniture,Pending,North,274.98,481.0,discount | new | return | bulk | online | priority,A
+REC-00331,2026-01-09T12:07:00,Books,Cancelled,South,495.53,47.0,priority,B
+REC-00829,2026-01-22T07:13:00,Grocery,Pending,East,885.09,485.0,return | online | retail,C
+REC-00185,2026-01-05T18:05:00,Books,Cancelled,South,765.49,256.0,retail | bulk | online | return | new,A
+REC-00118,2026-01-04T00:46:00,Clothing,Processing,West,421.83,49.0,retail | online | return,C
+REC-00031,2026-01-01T19:07:00,Electronics,Completed,East,,327.0,priority | return | retail,D
+REC-00408,2026-01-11T11:36:00,Grocery,Completed,North,774.42,231.0,return | discount | bulk | priority,D
+REC-00361,2026-01-10T06:37:00,Furniture,Processing,South,914.3,209.0,retail | discount | online | new | return | bulk,A
+REC-00544,2026-01-14T23:28:00,Electronics,Processing,North,262.9,31.0,priority | return | discount,C
+REC-00974,2026-01-26T00:38:00,Furniture,Pending,South,84.37,430.0,discount | online,A
+REC-00661,2026-01-17T23:37:00,Electronics,Cancelled,North,519.59,466.0,online | new | return | retail | priority | bulk,A
+REC-00899,2026-01-24T02:23:00,Grocery,Completed,East,329.45,321.0,discount | priority,D
+REC-00847,2026-01-22T18:19:00,Grocery,Processing,North,621.13,211.0,bulk | discount,A
+REC-00619,2026-01-16T21:43:00,Grocery,Cancelled,South,535.14,223.0,online,D
+REC-00301,2026-01-08T17:37:00,Electronics,Pending,North,172.19,488.0,discount | bulk | online,B
+REC-00420,2026-01-11T19:00:00,Grocery,Pending,North,162.17,166.0,new | return | discount | online | priority,C
+REC-00601,2026-01-16T10:37:00,Books,Processing,South,213.61,450.0,online | discount | bulk,D
+REC-01047,2026-01-27T21:39:00,Furniture,Completed,South,854.53,149.0,priority | discount | retail | new,B
+REC-00524,2026-01-14T11:08:00,Electronics,Cancelled,North,736.96,428.0,new | priority | discount,A
+REC-00982,2026-01-26T05:34:00,Clothing,Completed,South,400.6,381.0,new | priority | return,D
+REC-00035,2026-01-01T21:35:00,Electronics,Pending,East,,211.0,bulk | return | priority | online | new | retail,D
+REC-00911,2026-01-24T09:47:00,Books,Pending,East,292.5,230.0,priority | online | retail | new | bulk | return,D
+REC-00172,2026-01-05T10:04:00,Grocery,Completed,East,671.16,364.0,discount,C
+REC-00461,2026-01-12T20:17:00,Books,Completed,West,658.0,353.0,retail | online | new,B
+REC-00066,2026-01-02T16:42:00,Books,Cancelled,North,,152.0,online | priority,C
+REC-00840,2026-01-22T14:00:00,Electronics,Cancelled,West,537.09,162.0,retail,B
+REC-00648,2026-01-17T15:36:00,Clothing,Processing,North,113.38,27.0,priority | bulk | new | retail | online,
+REC-00920,2026-01-24T15:20:00,Grocery,Completed,South,877.25,85.0,online | return | bulk | retail,C
+REC-00383,2026-01-10T20:11:00,Electronics,Cancelled,East,461.37,267.0,discount | online | retail | priority | bulk,D
+REC-00362,2026-01-10T07:14:00,Clothing,Processing,South,782.71,269.0,new | priority | return | discount | bulk,B
+REC-00581,2026-01-15T22:17:00,Books,Pending,West,195.51,60.0,return | online | new,C
+REC-00205,2026-01-06T06:25:00,Books,Pending,North,914.1,90.0,bulk | priority | new | retail,D
+REC-00440,2026-01-12T07:20:00,Clothing,Cancelled,South,682.78,170.0,retail | bulk | online | discount,D
+REC-00393,2026-01-11T02:21:00,Electronics,Cancelled,East,803.58,161.0,return | new | bulk | discount,A
+REC-00622,2026-01-16T23:34:00,Clothing,Completed,North,833.37,7.0,new | discount | bulk | retail,C
+REC-00111,2026-01-03T20:27:00,Clothing,Pending,South,544.81,409.0,new | return,A
+REC-00638,2026-01-17T09:26:00,Furniture,Completed,South,636.33,464.0,bulk | new | retail,B
+REC-00327,2026-01-09T09:39:00,Clothing,Pending,North,325.69,113.0,bulk,C
+REC-00836,2026-01-22T11:32:00,Clothing,Processing,South,556.27,338.0,discount | return | bulk | priority | new | online,A
+REC-00279,2026-01-08T04:03:00,Books,Completed,South,963.14,403.0,new | online | priority | discount,
+REC-00766,2026-01-20T16:22:00,Grocery,Cancelled,South,247.68,395.0,new | bulk | priority | discount,D
+REC-00611,2026-01-16T16:47:00,Books,Completed,West,459.49,464.0,discount | return | online | retail,C
+REC-00434,2026-01-12T03:38:00,Clothing,Pending,West,906.57,436.0,priority | bulk | return | discount | online,C
+REC-00457,2026-01-12T17:49:00,Books,Completed,North,102.26,338.0,discount | bulk,A
+REC-00905,2026-01-24T06:05:00,Grocery,Pending,North,69.32,192.0,online | priority | return | retail,B
+REC-00888,2026-01-23T19:36:00,Furniture,Pending,West,463.25,467.0,priority | return | discount | new | bulk | retail,B
+REC-01000,2026-01-26T16:40:00,Furniture,Pending,North,880.36,405.0,retail | discount | return | online | priority,B
+REC-00422,2026-01-11T20:14:00,Grocery,Processing,North,355.91,453.0,return | online,C
+REC-00340,2026-01-09T17:40:00,Grocery,Processing,South,885.71,253.0,online | discount | retail | new,D
+REC-00639,2026-01-17T10:03:00,Books,Completed,North,123.04,305.0,priority | new | bulk | retail | discount,
+REC-00211,2026-01-06T10:07:00,Furniture,Completed,North,470.74,82.0,return | discount | online | new,C
+REC-00805,2026-01-21T16:25:00,Clothing,Cancelled,South,717.21,267.0,priority | new | online | bulk | retail | discount,A
+REC-00576,2026-01-15T19:12:00,Clothing,Pending,North,644.21,354.0,online | new | bulk,
+REC-00406,2026-01-11T10:22:00,Clothing,Cancelled,North,55.32,85.0,priority | return | retail | new,C
+REC-00355,2026-01-10T02:55:00,Books,Processing,East,858.06,267.0,bulk | new | discount | retail,A
+REC-00513,2026-01-14T04:21:00,Electronics,Completed,West,691.52,80.0,bulk | new | priority,
+REC-00396,2026-01-11T04:12:00,Furniture,Completed,South,112.68,467.0,retail | discount | bulk | priority | online,
+REC-00820,2026-01-22T01:40:00,Grocery,Cancelled,North,123.5,51.0,priority | online | bulk | discount | retail,A
+REC-00894,2026-01-23T23:18:00,Furniture,Cancelled,North,539.31,201.0,new | return,A
+REC-01016,2026-01-27T02:32:00,Electronics,Cancelled,East,85.53,171.0,online,A
+REC-00957,2026-01-25T14:09:00,Clothing,Pending,West,977.33,337.0,priority,C
+REC-00603,2026-01-16T11:51:00,Books,Completed,North,706.32,421.0,new | online | bulk,
+REC-00714,2026-01-19T08:18:00,Electronics,Processing,North,389.79,162.0,retail | bulk | new | discount,B
+REC-00189,2026-01-05T20:33:00,Clothing,Cancelled,North,392.49,231.0,online | discount | return | new | retail,
+REC-00409,2026-01-11T12:13:00,Electronics,Completed,West,840.43,248.0,bulk | priority | discount | return | online,B
+REC-00987,2026-01-26T08:39:00,Grocery,Completed,South,196.78,438.0,return | bulk | priority | discount | new,B
+REC-00561,2026-01-15T09:57:00,Clothing,Completed,South,468.94,331.0,new | return | discount | bulk,B
+REC-00549,2026-01-15T02:33:00,Clothing,Cancelled,South,996.03,257.0,bulk | new | online,
+REC-00260,2026-01-07T16:20:00,Furniture,Completed,West,967.14,170.0,new | bulk | return | online,B
+REC-00171,2026-01-05T09:27:00,Furniture,Cancelled,West,208.18,70.0,retail,
+REC-00451,2026-01-12T14:07:00,Furniture,Pending,South,165.78,309.0,bulk | new | priority | retail | discount | return,D
+REC-00284,2026-01-08T07:08:00,Books,Processing,East,895.21,391.0,new,A
+REC-00671,2026-01-18T05:47:00,Clothing,Processing,South,622.44,83.0,discount | online | priority | bulk | return | new,B
+REC-01060,2026-01-28T05:40:00,Electronics,Cancelled,East,507.06,445.0,return,D
+REC-00445,2026-01-12T10:25:00,Books,Pending,South,451.76,92.0,discount | return | priority | retail | bulk,A
+REC-00236,2026-01-07T01:32:00,Electronics,Processing,South,844.12,119.0,return,B
+REC-00748,2026-01-20T05:16:00,Furniture,Completed,North,721.4,223.0,bulk | return | retail | new,B
+REC-00443,2026-01-12T09:11:00,Electronics,Cancelled,West,657.37,77.0,retail | priority | discount,C
+REC-00313,2026-01-09T01:01:00,Books,Pending,West,84.08,291.0,retail,B
+REC-01049,2026-01-27T22:53:00,Grocery,Pending,West,335.43,163.0,discount | retail | priority,D
+REC-00048,2026-01-02T05:36:00,Furniture,Cancelled,East,,277.0,priority,B
+REC-00061,2026-01-02T13:37:00,Grocery,Processing,East,38.41,,priority | retail | bulk,C
+REC-00395,2026-01-11T03:35:00,Electronics,Processing,West,962.69,140.0,return | retail | bulk | priority,A
+REC-00250,2026-01-07T10:10:00,Furniture,Processing,West,561.42,263.0,new | bulk | return | online,A
+REC-00522,2026-01-14T09:54:00,Electronics,Completed,West,661.34,270.0,return | discount | online | new | priority,
+REC-00325,2026-01-09T08:25:00,Grocery,Processing,North,96.84,197.0,retail | priority,B
+REC-00011,2026-01-01T06:47:00,Books,Completed,West,387.8,,online | discount | new | return | bulk,C
+REC-00992,2026-01-26T11:44:00,Grocery,Pending,East,948.84,187.0,online | new | return,A
+REC-00711,2026-01-19T06:27:00,Clothing,Processing,West,238.51,483.0,new | bulk,
+REC-00703,2026-01-19T01:31:00,Grocery,Pending,South,413.5,390.0,new | retail | bulk,B
+REC-00241,2026-01-07T04:37:00,Electronics,Completed,North,411.23,194.0,retail | new | return | priority | discount,D
+REC-00065,2026-01-02T16:05:00,Grocery,Cancelled,East,258.89,,priority | online | new | bulk | discount | return,D
+REC-00366,2026-01-10T09:42:00,Electronics,Processing,North,171.28,293.0,bulk | priority,B
+REC-00021,2026-01-01T12:57:00,Electronics,Processing,North,,277.0,new,B
+REC-00612,2026-01-16T17:24:00,Clothing,Cancelled,South,44.97,473.0,return | online | discount | bulk | new,
+REC-00369,2026-01-10T11:33:00,Clothing,Processing,North,17.27,340.0,discount | return | bulk,
+REC-00330,2026-01-09T11:30:00,Clothing,Completed,East,948.08,289.0,discount | priority,D
+REC-00924,2026-01-24T17:48:00,Books,Pending,South,208.93,384.0,bulk | priority,C
+REC-00643,2026-01-17T12:31:00,Electronics,Pending,North,709.67,304.0,retail | return | bulk,B
+REC-00769,2026-01-20T18:13:00,Grocery,Cancelled,South,439.76,219.0,new,C
+REC-00860,2026-01-23T02:20:00,Grocery,Completed,East,936.75,157.0,priority | online | return | bulk,D
+REC-00431,2026-01-12T01:47:00,Clothing,Completed,East,789.02,155.0,new | online | retail | discount | priority,A
+REC-00157,2026-01-05T00:49:00,Clothing,Processing,North,618.66,124.0,retail | priority | new | online | discount,A
+REC-00997,2026-01-26T14:49:00,Grocery,Cancelled,East,895.96,230.0,return | new | retail | bulk | priority | online,A
+REC-00151,2026-01-04T21:07:00,Clothing,Completed,South,280.06,464.0,priority | retail | new | bulk | return,C
+REC-00848,2026-01-22T18:56:00,Grocery,Processing,West,797.21,451.0,discount | new | online | return | priority,C
+REC-00045,2026-01-02T03:45:00,Grocery,Processing,West,,336.0,new | bulk | retail | priority | return | discount,
+REC-01006,2026-01-26T20:22:00,Furniture,Processing,South,732.51,223.0,priority | retail | new,D
+REC-00207,2026-01-06T07:39:00,Furniture,Processing,East,200.88,58.0,priority | return | retail,
+REC-00801,2026-01-21T13:57:00,Furniture,Processing,East,888.8,401.0,retail | priority | online | new | bulk | return,
+REC-00426,2026-01-11T22:42:00,Electronics,Cancelled,South,327.11,43.0,priority,A
+REC-00741,2026-01-20T00:57:00,Grocery,Completed,East,867.78,422.0,retail | return | bulk | online,D
+REC-01013,2026-01-27T00:41:00,Furniture,Pending,North,548.09,137.0,discount | new | return | bulk | retail | priority,A
+REC-00159,2026-01-05T02:03:00,Clothing,Pending,North,773.79,377.0,priority | new | online,C
+REC-00191,2026-01-05T21:47:00,Books,Completed,North,48.52,366.0,bulk | retail | discount,D
+REC-00370,2026-01-10T12:10:00,Clothing,Completed,West,73.2,142.0,online | bulk | return | discount | new | retail,B
+REC-00537,2026-01-14T19:09:00,Books,Processing,East,94.23,257.0,bulk | return | priority | discount,D
+REC-00579,2026-01-15T21:03:00,Books,Cancelled,West,786.15,212.0,new | discount | online | return | retail | bulk,B
+REC-00291,2026-01-08T11:27:00,Grocery,Cancelled,South,631.8,78.0,discount | return | retail | priority,A
+REC-00220,2026-01-06T15:40:00,Clothing,Processing,West,536.61,422.0,priority | retail,C
+REC-00252,2026-01-07T11:24:00,Grocery,Pending,South,276.23,138.0,priority | new | bulk | retail,
+REC-00941,2026-01-25T04:17:00,Clothing,Pending,East,838.84,256.0,retail | priority | discount | online | new | bulk,C
